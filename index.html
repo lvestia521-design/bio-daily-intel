@@ -1,0 +1,1934 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
+  <title>已投项目与重点赛道 24h 动态归档</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --surface-alt: #f1f3f6;
+      --surface-hover: #e9ecf2;
+      --border: #e2e6ed;
+      --border-strong: #cbd2de;
+      --text: #111827;
+      --text-secondary: #374151;
+      --text-muted: #6b7280;
+      --accent: #1d4ed8;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --accent-text: #ffffff;
+      --link: #1d4ed8;
+      --success: #15803d;
+      --success-soft: #f0fdf4;
+      --success-border: #bbf7d0;
+      --warn: #b45309;
+      --warn-soft: #fffbeb;
+      --warn-border: #fde68a;
+      --danger: #b91c1c;
+      --danger-soft: #fef2f2;
+      --danger-border: #fecaca;
+      --shadow: 0 1px 2px rgba(16, 24, 40, 0.04);
+      --radius: 12px;
+      --radius-sm: 8px;
+      --font-sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b101b;
+      --surface: #131a29;
+      --surface-alt: #1a2336;
+      --surface-hover: #232e46;
+      --border: #25314a;
+      --border-strong: #374769;
+      --text: #f3f4f6;
+      --text-secondary: #d1d5db;
+      --text-muted: #9ca3af;
+      --accent: #3b82f6;
+      --accent-soft: rgba(59, 130, 246, 0.16);
+      --accent-border: rgba(96, 165, 250, 0.35);
+      --accent-text: #ffffff;
+      --link: #60a5fa;
+      --success: #4ade80;
+      --success-soft: rgba(34, 197, 94, 0.14);
+      --success-border: rgba(74, 222, 128, 0.3);
+      --warn: #fbbf24;
+      --warn-soft: rgba(245, 158, 11, 0.14);
+      --warn-border: rgba(251, 191, 36, 0.3);
+      --danger: #f87171;
+      --danger-soft: rgba(239, 68, 68, 0.14);
+      --danger-border: rgba(248, 113, 113, 0.3);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme="light"]) {
+        --bg: #0b101b;
+        --surface: #131a29;
+        --surface-alt: #1a2336;
+        --surface-hover: #232e46;
+        --border: #25314a;
+        --border-strong: #374769;
+        --text: #f3f4f6;
+        --text-secondary: #d1d5db;
+        --text-muted: #9ca3af;
+        --accent: #3b82f6;
+        --accent-soft: rgba(59, 130, 246, 0.16);
+        --accent-border: rgba(96, 165, 250, 0.35);
+        --accent-text: #ffffff;
+        --link: #60a5fa;
+        --success: #4ade80;
+        --success-soft: rgba(34, 197, 94, 0.14);
+        --success-border: rgba(74, 222, 128, 0.3);
+        --warn: #fbbf24;
+        --warn-soft: rgba(245, 158, 11, 0.14);
+        --warn-border: rgba(251, 191, 36, 0.3);
+        --danger: #f87171;
+        --danger-soft: rgba(239, 68, 68, 0.14);
+        --danger-border: rgba(248, 113, 113, 0.3);
+        --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+      }
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--font-sans);
+      font-size: 14px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 20px 16px 48px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    @media (min-width: 640px) {
+      .container { padding: 28px 24px 64px; gap: 18px; }
+    }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    @media (min-width: 640px) {
+      .panel { padding: 20px 22px; }
+    }
+
+    .hidden { display: none !important; }
+
+    /* Header */
+    .header-top {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .header-top {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: space-between;
+      }
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.4;
+      border: 1px solid transparent;
+      white-space: nowrap;
+    }
+
+    .badge-accent {
+      background: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .badge-soft {
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      border-color: var(--border);
+    }
+
+    .badge-portfolio {
+      background: var(--accent-soft);
+      color: var(--link);
+      border-color: var(--accent-border);
+      font-weight: 600;
+    }
+
+    .badge-success {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: var(--success-border);
+    }
+
+    .badge-warn {
+      background: var(--warn-soft);
+      color: var(--warn);
+      border-color: var(--warn-border);
+    }
+
+    .badge-danger {
+      background: var(--danger-soft);
+      color: var(--danger);
+      border-color: var(--danger-border);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.3;
+    }
+
+    @media (min-width: 640px) {
+      h1 { font-size: 22px; }
+    }
+
+    .subtitle {
+      margin: 6px 0 0;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .header-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    button, select, input {
+      font-family: inherit;
+      font-size: 12.5px;
+      color: inherit;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-weight: 500;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, opacity 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn:hover { background: var(--surface-hover); }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    .btn-primary:hover { opacity: 0.92; background: var(--accent); }
+
+    .btn-sm { padding: 5px 10px; font-size: 12px; }
+
+    .btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    .btn-link {
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--link);
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .btn-link:hover { text-decoration: underline; }
+
+    /* Mode Tabs */
+    .mode-tabs {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .tab-btn {
+      padding: 7px 14px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-muted);
+      font-size: 13px;
+      font-weight: 500;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .tab-btn:hover { color: var(--text); background: var(--surface-hover); }
+
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+
+    /* Date Controls */
+    .stack { display: flex; flex-direction: column; gap: 14px; }
+    .stack-sm { display: flex; flex-direction: column; gap: 10px; }
+
+    .date-bar {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .date-bar {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .date-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .muted { color: var(--text-muted); font-size: 12.5px; }
+    .mono { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+
+    .chip {
+      padding: 5px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text-secondary);
+      font-size: 12.5px;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+
+    .chip:hover { background: var(--surface-hover); color: var(--text); }
+
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-text);
+      font-weight: 500;
+    }
+
+    .chip.active-soft {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--link);
+      font-weight: 500;
+    }
+
+    .select, .input {
+      padding: 6px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      font-size: 12.5px;
+      outline: none;
+    }
+
+    .select:focus, .input:focus { border-color: var(--accent); }
+
+    .headline-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: var(--text-secondary);
+    }
+
+    .headline-box strong { color: var(--text); }
+
+    /* Portfolio Status Grid */
+    .status-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 560px) {
+      .status-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (min-width: 960px) {
+      .status-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+    }
+
+    .status-card {
+      text-align: left;
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+
+    .status-card:hover { background: var(--surface-hover); border-color: var(--border-strong); }
+
+    .status-card.has-update {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .status-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+
+    .status-name { font-size: 13px; font-weight: 600; color: var(--text); }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
+    .status-pill.active { color: var(--success); font-weight: 600; }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--text-muted);
+      opacity: 0.45;
+      display: inline-block;
+    }
+
+    .dot.active { background: var(--success); opacity: 1; }
+
+    .status-note {
+      margin: 0;
+      font-size: 12px;
+      color: var(--text-muted);
+      line-height: 1.45;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    /* Filters */
+    .filter-top {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 768px) {
+      .filter-top {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .track-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 2px;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .search-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .search-input { width: 100%; min-width: 0; }
+    @media (min-width: 768px) { .search-input { width: 240px; } }
+
+    .cat-bar {
+      display: none;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+    }
+
+    .cat-bar.open { display: flex; }
+
+    @media (min-width: 640px) {
+      .cat-bar { display: flex; }
+      .mobile-only { display: none !important; }
+    }
+
+    .count-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 4px;
+    }
+
+    /* News Cards */
+    .news-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .news-card { padding: 18px 22px; }
+    }
+
+    .news-card.is-portfolio {
+      border-left: 3px solid var(--accent);
+    }
+
+    .card-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .entity-name {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-secondary);
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 15.5px;
+      font-weight: 650;
+      line-height: 1.45;
+      color: var(--text);
+    }
+
+    @media (min-width: 640px) {
+      .card-title { font-size: 16.5px; }
+    }
+
+    .card-summary {
+      margin: 0;
+      font-size: 14px;
+      line-height: 1.7;
+      color: var(--text-secondary);
+    }
+
+    .card-insight {
+      padding: 10px 12px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      line-height: 1.6;
+      color: var(--text-muted);
+    }
+
+    .card-insight strong { color: var(--text); }
+
+    .card-sources {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+    }
+
+    .source-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--link);
+      font-size: 12.5px;
+      font-weight: 500;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .source-link:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent-border);
+      text-decoration: underline;
+    }
+
+    /* Portfolio View */
+    .company-head {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    @media (min-width: 640px) {
+      .company-head {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+      }
+    }
+
+    .company-title { margin: 0; font-size: 16.5px; font-weight: 700; }
+    .section-label { margin: 4px 0 0; font-size: 13px; font-weight: 600; color: var(--text-secondary); }
+
+    .baseline-box {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-size: 13px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .baseline-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    /* Summary View */
+    .summary-controls {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+
+    @media (min-width: 640px) {
+      .summary-controls { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    @media (min-width: 640px) {
+      .kpi-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+
+    .kpi-card {
+      padding: 12px 14px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+    }
+
+    .kpi-val { font-size: 20px; font-weight: 700; margin-top: 2px; color: var(--text); }
+
+    .bars-box {
+      padding: 14px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .bar-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 12.5px;
+    }
+
+    .bar-label {
+      width: 136px;
+      flex-shrink: 0;
+      color: var(--text-secondary);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .bar-track {
+      flex: 1;
+      height: 8px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .bar-num { width: 28px; text-align: right; font-weight: 600; }
+
+    .md-box {
+      margin: 0;
+      padding: 14px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      line-height: 1.65;
+      white-space: pre-wrap;
+      word-break: break-word;
+      overflow-x: auto;
+      color: var(--text-secondary);
+      max-height: 520px;
+      overflow-y: auto;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 16px;
+      color: var(--text-muted);
+    }
+
+    .empty-state p { margin: 6px 0 0; }
+    .empty-state strong { color: var(--text); font-size: 14.5px; }
+
+    .toast { color: var(--success); font-size: 12.5px; font-weight: 500; }
+
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--text-muted);
+      padding-top: 8px;
+    }
+
+    @media print {
+      .header-actions, .mode-tabs, .filter-panel, .date-controls, footer { display: none !important; }
+      body { background: #fff; color: #000; }
+      .panel, .news-card { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header class="panel">
+      <div class="header-top">
+        <div>
+          <div class="meta-row">
+            <span class="badge badge-accent">每日 08:30 自动更新</span>
+            <span id="headerArchiveCount" class="muted"></span>
+            <span id="headerBuildTime" class="muted"></span>
+          </div>
+          <h1>已投项目与重点赛道 24h 动态归档</h1>
+          <p class="subtitle">已投项目：格瑞农 · 赛桥生物 · 士泽生物 · 清普生物 · 天助畅运 ｜ 在投赛道：CGT · 创新药 · AI+医疗/制药（含每日≤1条 AI 全行业重磅）</p>
+        </div>
+        <div class="header-actions">
+          <button id="btnCopyUrl" type="button" class="btn">复制网页链接</button>
+          <button id="btnToggleTheme" type="button" class="btn" aria-label="切换浅色或深色主题">切换深/浅色</button>
+        </div>
+      </div>
+
+      <nav class="mode-tabs" aria-label="视图切换">
+        <button type="button" data-mode="daily" class="tab-btn active">按日归档查阅</button>
+        <button type="button" data-mode="portfolio" class="tab-btn">已投项目时间线 (5家)</button>
+        <button type="button" data-mode="summary" class="tab-btn">阶段总结与导出</button>
+      </nav>
+    </header>
+
+    <!-- MODE 1: DAILY -->
+    <main id="viewDaily" class="stack">
+      <section class="panel stack">
+        <div class="date-bar">
+          <div class="date-controls">
+            <span class="muted">归档日期：</span>
+            <button id="btnPrevDay" type="button" class="btn btn-sm" title="查看更早一日">‹ 上一期</button>
+            <div id="dateChips" class="date-controls"></div>
+            <select id="dateSelect" class="select" aria-label="选择归档日期"></select>
+            <button id="btnNextDay" type="button" class="btn btn-sm" title="查看更新一日">下一期 ›</button>
+          </div>
+          <span id="windowLabel" class="muted"></span>
+        </div>
+
+        <div id="headlineBox" class="headline-box"></div>
+
+        <div class="stack-sm">
+          <span class="muted">已投项目当日 24h 监测状态（点击任意项目查看专属档案与关联动态）</span>
+          <div id="portfolioStatusGrid" class="status-grid"></div>
+        </div>
+      </section>
+
+      <section class="panel filter-panel">
+        <div class="filter-top">
+          <div id="trackFilterBar" class="track-bar"></div>
+          <div class="search-row">
+            <input id="searchInput" type="search" class="input search-input" placeholder="搜索公司、靶点、药物或关键词..." />
+            <button id="btnToggleMobileCats" type="button" class="btn mobile-only">类别筛选</button>
+          </div>
+        </div>
+        <div id="categoryFilterWrap" class="cat-bar"></div>
+      </section>
+
+      <div class="count-row">
+        <span id="resultCountLabel" class="muted"></span>
+        <button id="btnResetFilters" type="button" class="btn-link hidden">重置筛选条件</button>
+      </div>
+
+      <div id="cardsContainer" class="stack-sm"></div>
+    </main>
+
+    <!-- MODE 2: PORTFOLIO -->
+    <section id="viewPortfolio" class="stack hidden">
+      <div class="panel">
+        <div class="company-head" style="border-bottom: none; padding-bottom: 0;">
+          <div>
+            <h2 class="company-title" style="font-size: 15.5px;">5 家已投项目专属档案与跨期动态轨迹</h2>
+            <p class="subtitle" style="margin-top: 4px;">自动聚合历史归档中各企业本体动态、同赛道高度关联情报及最近公开里程碑基线</p>
+          </div>
+          <div id="companyPickerBar" class="date-controls"></div>
+        </div>
+      </div>
+      <div id="portfolioDetailContainer" class="stack"></div>
+    </section>
+
+    <!-- MODE 3: SUMMARY -->
+    <section id="viewSummary" class="stack hidden">
+      <div class="panel stack">
+        <div class="company-head">
+          <div>
+            <h2 class="company-title" style="font-size: 15.5px;">按日期区间一键总结与导出</h2>
+            <p class="subtitle" style="margin-top: 4px;">选定起止日期与关注板块，实时统计并生成保留全部原始证据链接的 Markdown 总结稿</p>
+          </div>
+          <div class="header-actions">
+            <button id="btnCopyMd" type="button" class="btn btn-primary">复制 Markdown 总结</button>
+            <button id="btnDownloadMd" type="button" class="btn">下载 .md 文件</button>
+          </div>
+        </div>
+
+        <div class="summary-controls">
+          <label class="field">
+            <span>起始日期</span>
+            <select id="sumStartDate" class="select"></select>
+          </label>
+          <label class="field">
+            <span>结束日期</span>
+            <select id="sumEndDate" class="select"></select>
+          </label>
+          <label class="field">
+            <span>汇总范围</span>
+            <select id="sumTrackScope" class="select">
+              <option value="ALL">全部（已投项目 + 3大赛道）</option>
+              <option value="已投项目">仅已投项目</option>
+              <option value="CGT">仅 CGT 赛道</option>
+              <option value="创新药">仅 创新药 赛道</option>
+              <option value="AI+医疗/制药">仅 AI+医疗/制药</option>
+              <option value="AI全行业重磅">仅 AI全行业重磅</option>
+            </select>
+          </label>
+        </div>
+
+        <div id="summaryKpiGrid" class="kpi-grid"></div>
+        <div id="summaryCategoryBars" class="bars-box"></div>
+
+        <div class="stack-sm">
+          <div class="count-row">
+            <span class="muted">带证据链总结报告预览（可直接粘贴至飞书 / Notion / 周报文档）</span>
+            <span id="copyToast" class="toast hidden">已复制到剪贴板</span>
+          </div>
+          <pre id="summaryMarkdownBox" class="md-box"></pre>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      本看板每日 08:30（北京时间）自动检索过去 24 小时公开信息、去重并归档更新 · 每条动态均附原始出处链接供核验
+    </footer>
+  </div>
+
+  <script id="archive-data" type="application/json">{
+  "generated_at_bjt": "2026-12-18 00:11 (北京时间)",
+  "config": {
+    "title": "投后项目与重点赛道 24h 动态归档看板",
+    "schedule": "每天 08:30 (Asia/Shanghai)",
+    "portfolio_companies": [
+      {
+        "id": "geruinong",
+        "name": "格瑞农",
+        "fullName": "武汉格瑞农生物科技有限公司",
+        "sector": "噬菌体生物制造 / AI+合成生物",
+        "keywords": [
+          "格瑞农",
+          "武汉格瑞农",
+          "王喜亮",
+          "噬菌体"
+        ],
+        "baseline": "2025年底完成近亿元Pre-B轮融资（国信弘盛领投），建成全国首家噬菌体GMP工厂并加速AI噬菌体平台建设。",
+        "baselineUrl": "https://news.pedaily.cn/202512/558922.shtml",
+        "baselineDate": "2025-12-22"
+      },
+      {
+        "id": "saiqiao",
+        "name": "赛桥生物",
+        "fullName": "深圳赛桥生物创新技术有限公司 (CellBri)",
+        "sector": "CGT上游自动化核心装备与耗材",
+        "keywords": [
+          "赛桥生物",
+          "CellBri",
+          "商院芳",
+          "Gentle Harv"
+        ],
+        "baseline": "2026-12-10 联合弗若斯特沙利文、国家生物制造产业创新中心共同发布《2026全球细胞治疗产业上下游生态全景蓝皮书》。",
+        "baselineUrl": "https://www.frostchina.com/content/insight/detail/6b163b2ed183cdb3cdc087d7",
+        "baselineDate": "2026-12-10"
+      },
+      {
+        "id": "shize",
+        "name": "士泽生物",
+        "fullName": "士泽生物医药有限公司 (XellSmart)",
+        "sector": "通用型 iPSC 衍生神经细胞新药",
+        "keywords": [
+          "士泽生物",
+          "XellSmart",
+          "李翔",
+          "XS411"
+        ],
+        "baseline": "2026-12-16 官宣完成逾3亿元人民币D轮融资（上海国投先导与深创投联合领投），加速帕金森病XS411中美临床推进。",
+        "baselineUrl": "https://news.pedaily.cn/202612/573299.shtml",
+        "baselineDate": "2026-12-16"
+      },
+      {
+        "id": "qingpu",
+        "name": "清普生物",
+        "fullName": "南京清普生物科技有限公司",
+        "sector": "非成瘾性疼痛/镇痛创新药",
+        "keywords": [
+          "清普生物",
+          "南京清普",
+          "王青松"
+        ],
+        "baseline": "2026年7月完成约6亿元C轮融资，2026年8月广州子公司落地广州开发区，推进长效非成瘾镇痛新药全球临床。",
+        "baselineUrl": "https://gzw.gz.gov.cn/qy/qydt/content/post_10959621.html",
+        "baselineDate": "2026-08-11"
+      },
+      {
+        "id": "tianzhuchangyun",
+        "name": "天助畅运",
+        "fullName": "北京天助畅运医疗技术股份有限公司 (TransEasy)",
+        "sector": "疝与腹壁外科 / 善愈®吻合器高端耗材",
+        "keywords": [
+          "天助畅运",
+          "TransEasy",
+          "善愈",
+          "善释"
+        ],
+        "baseline": "2026年8月两款疝外科产品获TÜV莱茵欧盟MDR公告机构证书，2026年9月无锡华东生产运营基地建成亮相。",
+        "baselineUrl": "https://www.temedical.com/xwzx/gsdt/",
+        "baselineDate": "2026-08-28"
+      }
+    ],
+    "categories": [
+      "资本与交易",
+      "临床与监管审评",
+      "商业化与集采准入",
+      "技术范式与学术突破",
+      "产业政策与监管风向",
+      "投后治理与风险预警"
+    ],
+    "tracks": [
+      "已投项目",
+      "CGT",
+      "创新药",
+      "AI+医疗/制药",
+      "AI全行业重磅"
+    ]
+  },
+  "days": [
+    {
+      "date": "2026-12-17",
+      "window": "2026-12-16 22:30 ~ 2026-12-17 22:30 (最新过去24h)",
+      "headline": "英伟达参投 AI 小分子研发平台 Terray 1.57 亿美元 C 轮；英矽智能披露 AI 镇痛新药早期人体 PK 数据；美四州联合起诉九大 AI 巨头要求前沿模型安全禁令。",
+      "portfolio_status": {
+        "geruinong": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "saiqiao": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "shize": {
+          "hasUpdate": false,
+          "note": "12月16日D轮逾3亿元融资已于前一日归档（今日各财经媒体持续转载，已自动去重）"
+        },
+        "qingpu": {
+          "hasUpdate": false,
+          "note": "过去24h公司本体无新公告（注：同赛道英矽智能今日披露AI镇痛药早期人体数据，见下方赛道卡片）"
+        },
+        "tianzhuchangyun": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        }
+      },
+      "items": [
+        {
+          "id": "20261217-01",
+          "date": "2026-12-17",
+          "track": "AI+医疗/制药",
+          "entity": "Terray Therapeutics / NVIDIA",
+          "category": "资本与交易",
+          "importance": "重点关注",
+          "title": "Terray Therapeutics 完成 1.57 亿美元超额认购 C 轮融资，英伟达（NVIDIA）参投加码 Agentic AI 制药",
+          "summary": "美国加州 AI 生物科技公司 Terray Therapeutics 宣布完成 1.57 亿美元 C 轮融资，由 Apandion 领投，英伟达（NVIDIA）、Maverick Capital、Alexandria 等跟投。公司依托自研高通量微阵列芯片构建了超 250 亿条真实分子-靶点交互数据的数据库（每月新增约 10 亿条），驱动其闭环 Agentic AI 平台 EMMI 攻克难成药小分子设计。",
+          "insight": "已与 BMS、吉利德（Gilead）、Calico 达成多项合作。AI 制药一级市场大额融资正明显向拥有“自有超高通量湿实验数据生成闭环 + 智能体迭代”的干湿结合平台集中。",
+          "sources": [
+            {
+              "label": "BioSpace 融资详报",
+              "url": "https://www.biospace.com/business/terray-takes-home-157m-in-nvidia-backed-series-c-to-boost-ai-drug-discovery-platform"
+            }
+          ]
+        },
+        {
+          "id": "20261217-02",
+          "date": "2026-12-17",
+          "track": "AI+医疗/制药",
+          "relatedCompanyIds": [
+            "qingpu"
+          ],
+          "entity": "英矽智能 (Insilico Medicine)",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "英矽智能披露 AI 发现镇痛候选药 ISM9528 早期人体药代与痛觉模型数据，拟 2027 年启动正式临床",
+          "summary": "《中国新闻周刊》今日披露英矽智能阿布扎比 AI 团队发现的镇痛候选药 ISM9528 首次人体探索试验进展：该试验在获得阿联酋药品管理局与伦理批准后快速完成，初步数据显示药物吸收较快、血药浓度随剂量线性升高、半衰期约 9 小时，计划于 2027 年启动正式 IND 临床研究。",
+          "insight": "【投后关联 · 清普生物】疼痛/镇痛领域因具备成熟人体诱发痛觉模型，正成为 AI 制药快速验证早期人体 PK/PD 信号的切入赛道，值得与清普生物非成瘾镇痛管线同步跟踪。",
+          "sources": [
+            {
+              "label": "中新网 / 中国新闻周刊专访",
+              "url": "https://www.fj.chinanews.com.cn/news/2026/2026-12-17/595449.html"
+            }
+          ]
+        },
+        {
+          "id": "20261217-03",
+          "date": "2026-12-17",
+          "track": "AI+医疗/制药",
+          "entity": "兰丁智能 / 海光信息",
+          "category": "商业化与集采准入",
+          "importance": "重要",
+          "title": "武汉兰丁智能与海光信息签署战略合作协议，基于国产高端 GPU 构建全栈国产 AI 病理筛查出海体系",
+          "summary": "拥有超 1400 万例真实癌症筛查数据锤炼的病理诊断大模型企业兰丁智能，与国产算力龙头海光信息达成战略合作。兰丁病理大模型及智能体已完成与海光算力平台适配调试（后续拟接入新一代国产 GPU 深算四号），共同推进基层及海外多国普惠癌症筛查商业化落地。",
+          "insight": "“国产高端芯片底座 + 千万级临床数据垂直医疗大模型”捆绑出海，降低了发展中国家基层医疗 AI 部署算力门槛与供应链合规风险。",
+          "sources": [
+            {
+              "label": "武汉市科技局官方科技新闻",
+              "url": "https://kjj.wuhan.gov.cn/xwzx_8/kjspxw/202612/t20261217_2895112.html"
+            }
+          ]
+        },
+        {
+          "id": "20261217-04",
+          "date": "2026-12-17",
+          "track": "CGT",
+          "relatedCompanyIds": [
+            "shize"
+          ],
+          "entity": "Cell 最新研究解读 (AASJ)",
+          "category": "技术范式与学术突破",
+          "importance": "重要",
+          "title": "工程化“非杀伤型”脑靶向 CAR-T 在阿尔茨海默病模型中局部递送 GAS6 激活小胶质细胞清除淀粉样斑块",
+          "summary": "基于《Cell》最新在线发表研究，科研团队剥离了传统 CAR-T 的细胞毒杀伤效应，改造成仅在识别脑内淀粉样斑块抗原时富集并局部分泌 GAS6 分子的“活体递送型 CAR-T”，成功在 AD 小鼠模型中招募并激活干扰素响应型小胶质细胞（MG3），消除绝大部分斑块并显著改善认知测试表现。",
+          "insight": "【投后关联 · 士泽生物】将工程化免疫细胞作为中枢神经系统（CNS）局部靶向蛋白分泌载体，拓展了细胞疗法在神经退行性疾病与神经炎症中的全新设计范式。",
+          "sources": [
+            {
+              "label": "AASJ 12月17日学术评述",
+              "url": "https://aasj.jp/date/2026/12/17"
+            }
+          ]
+        },
+        {
+          "id": "20261217-05",
+          "date": "2026-12-17",
+          "track": "CGT",
+          "entity": "Capricor Therapeutics",
+          "category": "投后治理与风险预警",
+          "importance": "重要",
+          "title": "细胞治疗药企 Capricor 宣布裁员近 50%，大幅压缩非核心开支以全力冲刺杜氏肌营养不良（DMD）疗法上市",
+          "summary": "据 BioSpace 今日追踪报道，美国细胞与外泌体疗法开发商 Capricor Therapeutics 宣布裁减近一半员工，通过组织瘦身保留现金流跑道，将资源高度聚焦于其核心杜氏肌营养不良症（DMD）细胞疗法的后期监管与商业化推进。",
+          "insight": "海外中小型 CGT Biotech 现金流管理依然高度紧绷，进入商业化前夜的细胞治疗企业普遍采取“砍早研保核心单品”的防御性资金策略。",
+          "sources": [
+            {
+              "label": "BioSpace 行业动态追踪",
+              "url": "https://www.biospace.com/business/terray-takes-home-157m-in-nvidia-backed-series-c-to-boost-ai-drug-discovery-platform"
+            }
+          ]
+        },
+        {
+          "id": "20261217-06",
+          "date": "2026-12-17",
+          "track": "创新药",
+          "entity": "奥赛康 / Parabilis Medicines",
+          "category": "临床与监管审评",
+          "importance": "重要",
+          "title": "奥赛康 1 类新药 ASKC202 一线肺癌 III 期完成首例入组；Parabilis 启动 β-catenin/TCF 新药全球 III 期",
+          "summary": "国内方面，奥赛康（002755）今日公告子公司 1 类创新药 ASKC202 片联合利厄替尼一线治疗 EGFR 突变伴 MET 过表达 NSCLC 的随机双盲对照 III 期临床（头对头对照奥希替尼）完成首例入组。海外方面，Parabilis Medicines 今日宣布启动阻断 β-catenin 与 TCF 转录因子相互作用的螺旋多肽药物 Zolucatetide 治疗硬纤维瘤的全球 III 期 PEDESTAL 注册临床。",
+          "insight": "EGFR 耐药/共突变一线联用进入三代 TKI 头对头确证期；长期被视为“不可成药”的细胞内转录因子蛋白互作靶点借助新型稳定多肽平台迈入全球 III 期注册验证。",
+          "sources": [
+            {
+              "label": "证券市场周刊（奥赛康公告）",
+              "url": "https://static.weeklyonstock.com/26/1217/AKX26121718192336555.html"
+            },
+            {
+              "label": "GlobeNewswire（Parabilis官方通稿）",
+              "url": "https://www.globenewswire.com/news-release/2026/12/17/3423380/0/zh-hans/parabilis-medicines-%E5%90%AF%E5%8A%A8-zolucatetide-%E6%B2%BB%E7%96%97%E7%A1%AC%E7%BA%A4%E7%BB%B4%E7%98%A4%E7%9A%84%E5%85%A8%E7%90%83-3-%E6%9C%9F-pedestal-%E6%B3%A8%E5%86%8C%E4%B8%B4%E5%BA%8A%E8%AF%95%E9%AA%8C.html"
+            }
+          ]
+        },
+        {
+          "id": "20261217-07",
+          "date": "2026-12-17",
+          "track": "创新药",
+          "entity": "国家卫健委 / 国家药监局器审中心",
+          "category": "产业政策与监管风向",
+          "importance": "常规跟踪",
+          "title": "七部门印发《基层卫生健康发展“十五五”规划》强化用药保障；“十五五”全国拟新增大型医用设备 4009 台",
+          "summary": "国家卫健委、发改委等七部门联合印发《基层卫生健康发展“十五五”规划》加强基层上下级用药衔接保障；同日卫健委发布“十五五”大型医用设备配置规划（全国拟新增 4009 台），国家药监局器审中心发布数字 PCR 分析仪注册审查指导原则。",
+          "insight": "县域与基层用药衔接目录扩容利好国产高性价比创新药械下沉放量，高端诊断及大型医械配置额度明确释放“十五五”采购空间。",
+          "sources": [
+            {
+              "label": "中国食品药品网（基层卫生规划）",
+              "url": "https://www.cnpharm.com/c/2026-12-17/1112819.shtml"
+            },
+            {
+              "label": "中国食品药品网（大型设备规划）",
+              "url": "https://www.cnpharm.com/c/2026-12-17/1112821.shtml"
+            },
+            {
+              "label": "中国食品药品网（数字PCR审评原则）",
+              "url": "https://www.cnpharm.com/c/2026-12-17/1112686.shtml"
+            }
+          ]
+        },
+        {
+          "id": "20261217-08",
+          "date": "2026-12-17",
+          "track": "AI全行业重磅",
+          "entity": "OpenAI / Anthropic / Google / 美国四州总检察长",
+          "category": "产业政策与监管风向",
+          "importance": "重点关注",
+          "title": "【AI全行业精选】美国新墨西哥等四州联合起诉 OpenAI、Anthropic、Google 等九大巨头，申请高风险模型发布前安全禁令",
+          "summary": "由新墨西哥州牵头的美国四州跨党派总检察长在联邦地区法院对 OpenAI、Anthropic、Google、Meta、xAI/SpaceX 等九家前沿 AI 开发商提起联合诉讼，并附上 16 位 AI 专家与吹哨人声明申请加急初步禁令，要求在通过独立第三方安全评估前暂停训练和发布新一代高风险前沿系统。",
+          "insight": "在联邦立法尚未落地之际，州级司法诉讼首次直接以禁令救济冲击前沿基座模型训练与发布节奏，成为 2027 年全球大模型监管博弈的关键风向标。",
+          "sources": [
+            {
+              "label": "CASRAI 诉讼案卷与多源汇总",
+              "url": "https://casrai.org/news/four-states-ai-safety-lawsuit-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2026-12-16",
+      "window": "2026-12-15 08:30 ~ 2026-12-16 08:30 (补录前一日完整24h归档)",
+      "headline": "已投项目【士泽生物】官宣完成逾3亿元D轮融资；瑞博生物与拜耳达成10.34亿欧元心脏siRNA出海合作；Kyverna自免CAR-T获FDA优先审评。",
+      "portfolio_status": {
+        "geruinong": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "saiqiao": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（近7日内联合沙利文发布细胞治疗生态蓝皮书）"
+        },
+        "shize": {
+          "hasUpdate": true,
+          "note": "重大融资：官宣完成逾3亿元人民币D轮融资"
+        },
+        "qingpu": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "tianzhuchangyun": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        }
+      },
+      "items": [
+        {
+          "id": "20261216-01",
+          "date": "2026-12-16",
+          "track": "已投项目",
+          "companyId": "shize",
+          "entity": "士泽生物",
+          "category": "资本与交易",
+          "importance": "重点关注",
+          "title": "士泽生物宣布完成逾 3 亿元人民币 D 轮融资，上海国投先导与深创投联合领投",
+          "summary": "士泽生物官宣完成逾 3 亿元人民币 D 轮市场化融资（继 2026 年初 5 亿元 C/C+ 轮后年内再获大额融资）。本轮由上海国投先导与深创投（携手社保湾区科创基金）联合领投，国信弘盛等机构共同投资。",
+          "insight": "资金将加速通用型 iPSC 衍生神经细胞新药管线推进，包括原发性/早发型帕金森病（XS411）中国注册临床 II 期及美国注册临床 I 期、渐冻症（ALS）及多系统萎缩临床转化与产业化建设。",
+          "sources": [
+            {
+              "label": "投资界详情",
+              "url": "https://news.pedaily.cn/202612/573299.shtml"
+            },
+            {
+              "label": "科创板日报",
+              "url": "https://www.chinastarmarket.cn/detail/2564192"
+            },
+            {
+              "label": "动脉网报道",
+              "url": "https://www.vbdata.cn/intelDetail/1174174"
+            }
+          ]
+        },
+        {
+          "id": "20261216-02",
+          "date": "2026-12-16",
+          "track": "创新药",
+          "entity": "瑞博生物 / 拜耳 (Bayer)",
+          "category": "资本与交易",
+          "importance": "重点关注",
+          "title": "苏州瑞博生物与拜耳达成潜在总额 10.34 亿欧元心脏靶向 siRNA 全球合作及许可协议",
+          "summary": "瑞博生物及其瑞典子公司 Ribocure 与拜耳签署合作许可协议，共同开发 2 个心脏靶向 siRNA 偶联药物初始项目（拜耳拥有扩展至最多 6 个额外项目的选择权）。瑞博将获 3400 万欧元首付款及近期款项，以及最高 10 亿欧元里程碑付款与分级销售提成。",
+          "insight": "继年内与 Madrigal、Sobi 各签 44 亿美元合作后，瑞博年内三大 BD 潜在总额逼近百亿美元，标志跨国药企对中国小核酸“肝外精准递送平台（心肌靶向）”开启系统性采购。",
+          "sources": [
+            {
+              "label": "瑞博生物官网新闻",
+              "url": "https://www.ribolia.com/media-center/ribo-newsroom"
+            },
+            {
+              "label": "21世纪经济报道",
+              "url": "https://m.21jingji.com/article/20261216/herald/76301785302c7d0289a818a975b9b3bb.html"
+            },
+            {
+              "label": "36氪深度解析",
+              "url": "https://www.36kr.com/p/4116133792798593"
+            }
+          ]
+        },
+        {
+          "id": "20261216-03",
+          "date": "2026-12-16",
+          "track": "CGT",
+          "entity": "Kyverna Therapeutics",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "Kyverna 靶向 CD19 自体 CAR-T（miv-cel）获美国 FDA 受理 BLA 并授予优先审评",
+          "summary": "美国 FDA 正式受理 Kyverna 开发的 miv-cel（KYV-101）治疗僵人综合征（SPS）的生物制品许可申请（BLA）并授予优先审评资格，PDUFA 目标审评日期定为 2027 年 6 月 15 日。注册 II 期 KYSA-8 数据显示单次输注后 1 年步行测试中位改善 49%，92% 患者摆脱慢性免疫治疗且无高级别 CRS/ICANS。",
+          "insight": "若顺利获批，miv-cel 将成为全球首款获 FDA 批准用于自身免疫性疾病的 CAR-T 疗法，为神经自免及更广泛的 B 细胞自免 CGT 赛道确立关键监管先例。",
+          "sources": [
+            {
+              "label": "BioSpace FDA报道",
+              "url": "https://www.biospace.com/fda/kyvernas-car-t-gets-quick-fda-review-sparking-hope-for-autoimmune-cell-therapy"
+            },
+            {
+              "label": "Pharmacally审评详情",
+              "url": "https://pharmacally.com/kyverna-miv-cel-bla-priority-review-stiff-person-syndrome/"
+            }
+          ]
+        },
+        {
+          "id": "20261216-04",
+          "date": "2026-12-16",
+          "track": "创新药",
+          "entity": "康蒂尼药业 / 礼新医药 / 康诺亚",
+          "category": "临床与监管审评",
+          "importance": "重要",
+          "title": "NMPA 批准 1 类新药羟吡非尼酮上市；礼新 CLDN18.2 ADC 与康诺亚双抗获 CDE 突破性治疗认定",
+          "summary": "国家药监局通过优先审评批准康蒂尼药业 1 类创新药羟吡非尼酮胶囊（康先瑞）上市，用于慢乙肝显著肝纤维化治疗。同日，礼新医药维特柯妥拜单抗（LM-302）一线治疗胰腺癌、康诺亚 BCMA×CD3 双抗 CM336 均获 CDE 纳入突破性治疗品种。",
+          "insight": "慢乙肝抗纤维化迎来国产原创靶向小分子新药；CDE 突破性治疗通道持续向胰腺癌及自免血小板减少症等高未满足临床需求倾斜。",
+          "sources": [
+            {
+              "label": "中国新闻网（NMPA获批）",
+              "url": "https://www.chinanews.com.cn/jk/2026/12-16/10749810.shtml"
+            },
+            {
+              "label": "新浪财经（LM-302突破性认定）",
+              "url": "https://cj.sina.cn/articles/view/8262691705/1ec7eab7907201mr1q?from=science"
+            },
+            {
+              "label": "摩熵医药（康诺亚CM336）",
+              "url": "https://www.pharnexcloud.com/zixun/shiye/lcyj_407346"
+            }
+          ]
+        },
+        {
+          "id": "20261216-05",
+          "date": "2026-12-16",
+          "track": "创新药",
+          "entity": "国家医保局",
+          "category": "商业化与集采准入",
+          "importance": "重要",
+          "title": "国家医保局明确未来 5 年全国落实集采药品“定额报销”支付标准，加速院内与商保分层",
+          "summary": "围绕 2026 年全国医疗保障工作会议部署，医保局将在未来 5 年内推动目录内集采药品按集采中选价“定额报销”在全国落地（超出部分由个人或商保承担），同时结合 DRG 除外支付等政策保留非中选原研/创新药合理使用通道。",
+          "insight": "基本医保全面退出成熟过评品种的高溢价补贴，倒逼药企向真创新差异化品种转型，并为商业健康险承接差异化用药腾挪支付空间。",
+          "sources": [
+            {
+              "label": "每日经济新闻深度报道",
+              "url": "https://www.nbd.com.cn/articles/2026-12-16/4680173.html"
+            }
+          ]
+        },
+        {
+          "id": "20261216-06",
+          "date": "2026-12-16",
+          "track": "CGT",
+          "relatedCompanyIds": [
+            "saiqiao",
+            "shize"
+          ],
+          "entity": "上海理工大学团队 / 京都大学",
+          "category": "技术范式与学术突破",
+          "importance": "重要",
+          "title": "大体积类器官与再生胰岛冻存技术 CRYSTL 突破；京都大学证实先制采集 T 细胞显著提升 CAR-T 早期扩增",
+          "summary": "上理工团队开发系统工程化超低温冻存方案 CRYSTL，在接近临床体量的 250mL 冻存袋中实现肝类器官复苏活性 83.9%、干细胞再生胰岛活性 92.3% 且体内功能完整。同日京都大学在《eJHaem》发表研究证实大 B 细胞淋巴瘤早期先制单采 T 细胞可显著提升 CAR-T 制造初期细胞扩增能力。",
+          "insight": "直接关联【士泽生物】（现货型干细胞/iPSC 冻存制剂）与【赛桥生物】（标准化程序降温及细胞制备工艺装备），上游冻存与单采工艺正加速决定 CGT 商业化可及性。",
+          "sources": [
+            {
+              "label": "中国科技网（科技日报）",
+              "url": "https://www.stdaily.com/web/gdxw/2026-12/16/content_631192.html"
+            },
+            {
+              "label": "京都大学研究公报",
+              "url": "https://www.kyoto-u.ac.jp/ja/research-news/2026-12-16-1"
+            }
+          ]
+        },
+        {
+          "id": "20261216-07",
+          "date": "2026-12-16",
+          "track": "AI+医疗/制药",
+          "relatedCompanyIds": [
+            "qingpu"
+          ],
+          "entity": "OpenAI Foundation",
+          "category": "技术范式与学术突破",
+          "importance": "重要",
+          "title": "OpenAI 基金会启动“高负担疾病”生命科学专项，首期投入 2 亿美元资助 AI 药物研发与临床预警",
+          "summary": "OpenAI 基金会推出第三项生命科学计划（High-Burden Diseases），宣布首批投入 2 亿美元研发资助，联合 UCSF、利物浦热带医学院、TB Alliance 及西北大学等，利用 AI 研发结核病长效注射制剂（目标将 6-18 个月疗程缩短至 1-4 个月）、AI 疫苗抗原设计及新生儿多模态临床恶化预警算法。",
+          "insight": "其中 AI 预测长效注射制剂（LAI）理化性质与人体 PK 模型的开源工具链，与【清普生物】所在的复杂长效递送制剂研发方向具有较高方法学参考价值。",
+          "sources": [
+            {
+              "label": "OpenAI Foundation 官方公告",
+              "url": "https://openaifoundation.org/news/high-burden-diseases"
+            }
+          ]
+        },
+        {
+          "id": "20261216-08",
+          "date": "2026-12-16",
+          "track": "AI全行业重磅",
+          "entity": "Google / 美国联邦贸易委员会 (FTC)",
+          "category": "产业政策与监管风向",
+          "importance": "重要",
+          "title": "【AI全行业精选】FTC 与 Google 达成创纪录 10 亿美元和解，强制开放青少年与学校搜索关闭 AI 模式选项",
+          "summary": "美国联邦贸易委员会（FTC）宣布与 Google 达成创纪录的 10 亿美元儿童隐私合规和解协议；作为核心整改条款之一，Google 将允许中小学校及家长管理账号在搜索引擎中一键关闭生成式 AI 模式功能。",
+          "insight": "生成式 AI 在默认入口的强制嵌入正面临欧美监管层围绕未成年人保护与用户选择权的刚性约束。",
+          "sources": [
+            {
+              "label": "FTC 官方新闻稿",
+              "url": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law"
+            },
+            {
+              "label": "美联社报道",
+              "url": "https://www.kvue.com/article/syndication/associatedpress/google-says-it-will-let-schools-using-its-search-tool-opt-out-of-ai-in-a-settlement-with-the-federal-trade-commission/616-46b18e8a-2594-4304-a2e0-dafdd47ab2f7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}</script>
+
+  <script>
+    (function () {
+      const raw = JSON.parse(document.getElementById('archive-data').textContent);
+      const config = raw.config;
+      const days = raw.days.slice().sort((a, b) => b.date.localeCompare(a.date));
+      const allItems = days.flatMap(d => d.items);
+
+      // URL hash support for sharing a specific date (e.g. #2026-12-16)
+      const initialHash = (location.hash || '').replace(/^#/, '');
+      const validHashDate = days.some(d => d.date === initialHash) || initialHash === 'ALL';
+
+      const state = {
+        mode: 'daily',
+        selectedDate: validHashDate ? initialHash : (days[0]?.date || 'ALL'),
+        selectedTrack: 'ALL',
+        selectedCategory: 'ALL',
+        searchQuery: '',
+        selectedCompanyId: 'ALL',
+        sumStart: days[days.length - 1]?.date || '',
+        sumEnd: days[0]?.date || '',
+        sumScope: 'ALL'
+      };
+
+      function esc(str) {
+        return String(str || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function safeUrl(url) {
+        const s = String(url || '').trim();
+        return /^https?:\/\//i.test(s) ? s : '#';
+      }
+
+      function renderHeaderMeta() {
+        document.getElementById('headerArchiveCount').textContent =
+          `已归档 ${days.length} 期 · 共 ${allItems.length} 条核验动态`;
+        if (raw.generated_at_bjt) {
+          document.getElementById('headerBuildTime').textContent =
+            `最近刷新：${raw.generated_at_bjt}`;
+        }
+      }
+
+      function renderModeTabs() {
+        document.querySelectorAll('.tab-btn').forEach(btn => {
+          btn.classList.toggle('active', btn.dataset.mode === state.mode);
+        });
+        document.getElementById('viewDaily').classList.toggle('hidden', state.mode !== 'daily');
+        document.getElementById('viewPortfolio').classList.toggle('hidden', state.mode !== 'portfolio');
+        document.getElementById('viewSummary').classList.toggle('hidden', state.mode !== 'summary');
+      }
+
+      function setSelectedDate(nextDate) {
+        state.selectedDate = nextDate;
+        try { history.replaceState(null, '', '#' + encodeURIComponent(nextDate)); } catch (_) {}
+        renderDailyView();
+      }
+
+      function renderDateControls() {
+        const chipsEl = document.getElementById('dateChips');
+        const selectEl = document.getElementById('dateSelect');
+        const prevBtn = document.getElementById('btnPrevDay');
+        const nextBtn = document.getElementById('btnNextDay');
+
+        const chipDates = days.slice(0, 4);
+        chipsEl.innerHTML = chipDates.map((d, idx) => {
+          const active = state.selectedDate === d.date ? 'active' : '';
+          const badge = idx === 0 ? ' (最新)' : '';
+          return `<button type="button" data-date="${esc(d.date)}" class="chip ${active}">${esc(d.date)}${badge}</button>`;
+        }).join('') + `
+          <button type="button" data-date="ALL" class="chip ${state.selectedDate === 'ALL' ? 'active' : ''}">跨日全部 (${allItems.length})</button>
+        `;
+
+        selectEl.innerHTML =
+          days.map((d, idx) => `<option value="${esc(d.date)}" ${state.selectedDate === d.date ? 'selected' : ''}>${esc(d.date)}${idx === 0 ? ' · 最新一期' : ''} (${d.items.length}条)</option>`).join('') +
+          `<option value="ALL" ${state.selectedDate === 'ALL' ? 'selected' : ''}>跨日全部归档 (${allItems.length}条)</option>`;
+
+        const curIdx = days.findIndex(d => d.date === state.selectedDate);
+        prevBtn.disabled = curIdx === -1 || curIdx >= days.length - 1;
+        nextBtn.disabled = curIdx === -1 || curIdx <= 0;
+
+        chipsEl.querySelectorAll('.chip').forEach(btn => {
+          btn.addEventListener('click', () => setSelectedDate(btn.dataset.date));
+        });
+      }
+
+      function renderPortfolioStatusStrip(dayObj) {
+        const grid = document.getElementById('portfolioStatusGrid');
+        grid.innerHTML = config.portfolio_companies.map(comp => {
+          let hasUpdate = false;
+          let note = '';
+          if (dayObj) {
+            const st = (dayObj.portfolio_status || {})[comp.id] || {};
+            hasUpdate = !!st.hasUpdate;
+            note = st.note || '过去24h无新增公开报道';
+          } else {
+            const hits = allItems.filter(it => it.companyId === comp.id);
+            hasUpdate = hits.length > 0;
+            note = hasUpdate ? `归档期内共 ${hits.length} 条重大动态` : '归档期内无新增公告（点击看基线）';
+          }
+          return `
+            <button type="button" data-comp="${esc(comp.id)}" class="status-card ${hasUpdate ? 'has-update' : ''}">
+              <div class="status-card-head">
+                <span class="status-name">${esc(comp.name)}</span>
+                <span class="status-pill ${hasUpdate ? 'active' : ''}">
+                  <span class="dot ${hasUpdate ? 'active' : ''}"></span>
+                  ${hasUpdate ? '有动态' : '平稳'}
+                </span>
+              </div>
+              <p class="status-note">${esc(note)}</p>
+            </button>
+          `;
+        }).join('');
+
+        grid.querySelectorAll('.status-card').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.mode = 'portfolio';
+            state.selectedCompanyId = btn.dataset.comp;
+            renderModeTabs();
+            renderPortfolioView();
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+          });
+        });
+      }
+
+      function renderFilterBars(baseItems) {
+        const trackBar = document.getElementById('trackFilterBar');
+        const tracks = ['ALL', ...config.tracks];
+        trackBar.innerHTML = tracks.map(t => {
+          const count = t === 'ALL' ? baseItems.length : baseItems.filter(i => i.track === t).length;
+          const label = t === 'ALL' ? '全部板块' : t;
+          const active = state.selectedTrack === t ? 'active' : '';
+          return `<button type="button" data-track="${esc(t)}" class="chip ${active}">${esc(label)} (${count})</button>`;
+        }).join('');
+
+        trackBar.querySelectorAll('.chip').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedTrack = btn.dataset.track;
+            renderDailyCards();
+          });
+        });
+
+        const catBar = document.getElementById('categoryFilterWrap');
+        const cats = ['ALL', ...config.categories];
+        catBar.innerHTML = `<span class="muted" style="margin-right: 4px;">事件类别：</span>` + cats.map(c => {
+          const count = c === 'ALL' ? baseItems.length : baseItems.filter(i => i.category === c).length;
+          const label = c === 'ALL' ? '全部类别' : c;
+          const active = state.selectedCategory === c ? 'active-soft' : '';
+          return `<button type="button" data-cat="${esc(c)}" class="chip ${active}">${esc(label)} (${count})</button>`;
+        }).join('');
+
+        catBar.querySelectorAll('.chip').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedCategory = btn.dataset.cat;
+            renderDailyCards();
+          });
+        });
+      }
+
+      function categoryBadgeClass(cat) {
+        if (cat === '投后治理与风险预警') return 'badge badge-danger';
+        if (cat === '资本与交易') return 'badge badge-warn';
+        if (cat === '临床与监管审评') return 'badge badge-success';
+        return 'badge badge-soft';
+      }
+
+      function renderCardHTML(item) {
+        const isPortfolio = item.track === '已投项目';
+        const trackBadge = isPortfolio
+          ? `<span class="badge badge-portfolio">已投项目</span>`
+          : `<span class="badge badge-soft">${esc(item.track)}</span>`;
+
+        const impBadge = item.importance === '重点关注'
+          ? `<span class="badge badge-accent">★ 重点关注</span>`
+          : `<span class="badge badge-soft">${esc(item.importance || '重要')}</span>`;
+
+        const sourcesHtml = (item.sources || []).map(src => `
+          <a href="${esc(safeUrl(src.url))}" target="_blank" rel="noopener noreferrer" class="source-link">
+            <span>${esc(src.label)}</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        `).join('');
+
+        return `
+          <article class="news-card ${isPortfolio ? 'is-portfolio' : ''}">
+            <div class="card-head">
+              <div class="card-tags">
+                ${trackBadge}
+                <span class="${categoryBadgeClass(item.category)}">${esc(item.category)}</span>
+                ${impBadge}
+                <span class="entity-name">· ${esc(item.entity)}</span>
+              </div>
+              <span class="muted mono">${esc(item.date)}</span>
+            </div>
+
+            <h3 class="card-title">${esc(item.title)}</h3>
+            <p class="card-summary">${esc(item.summary)}</p>
+
+            ${item.insight ? `
+              <div class="card-insight">
+                <strong>投研关注点：</strong>${esc(item.insight)}
+              </div>
+            ` : ''}
+
+            <div class="card-sources">
+              <span class="muted">证据与新闻来源：</span>
+              ${sourcesHtml}
+            </div>
+          </article>
+        `;
+      }
+
+      function getBaseItemsForSelectedDate() {
+        if (state.selectedDate === 'ALL') return allItems;
+        const d = days.find(x => x.date === state.selectedDate);
+        return d ? d.items : [];
+      }
+
+      function renderDailyCards() {
+        const baseItems = getBaseItemsForSelectedDate();
+        renderFilterBars(baseItems);
+
+        const q = state.searchQuery.trim().toLowerCase();
+        const filtered = baseItems.filter(it => {
+          if (state.selectedTrack !== 'ALL' && it.track !== state.selectedTrack) return false;
+          if (state.selectedCategory !== 'ALL' && it.category !== state.selectedCategory) return false;
+          if (q) {
+            const hay = `${it.title} ${it.entity} ${it.summary} ${it.insight} ${it.category} ${it.track}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        const hasFilter = state.selectedTrack !== 'ALL' || state.selectedCategory !== 'ALL' || q !== '';
+        document.getElementById('btnResetFilters').classList.toggle('hidden', !hasFilter);
+        document.getElementById('resultCountLabel').textContent = `当前显示 ${filtered.length} / ${baseItems.length} 条动态`;
+
+        const container = document.getElementById('cardsContainer');
+        if (filtered.length === 0) {
+          container.innerHTML = `
+            <div class="panel empty-state">
+              <strong>当前筛选条件下暂无匹配动态</strong>
+              <p>可尝试切换归档日期或点击“重置筛选条件”</p>
+            </div>
+          `;
+        } else {
+          container.innerHTML = filtered.map(renderCardHTML).join('');
+        }
+      }
+
+      function renderDailyView() {
+        renderDateControls();
+        const dayObj = state.selectedDate === 'ALL' ? null : days.find(x => x.date === state.selectedDate);
+        document.getElementById('windowLabel').textContent = dayObj
+          ? `统计窗口：${dayObj.window}`
+          : `统计窗口：${days[days.length - 1]?.date || ''} 至 ${days[0]?.date || ''}（全量归档）`;
+
+        document.getElementById('headlineBox').innerHTML = dayObj
+          ? `<strong>当期核心导读：</strong>${esc(dayObj.headline)}`
+          : `<strong>全量归档导读：</strong>当前合并展示全部 ${days.length} 期已归档动态，支持跨日期搜索与按类别过滤。`;
+
+        renderPortfolioStatusStrip(dayObj);
+        renderDailyCards();
+      }
+
+      function renderPortfolioView() {
+        const picker = document.getElementById('companyPickerBar');
+        const opts = [{ id: 'ALL', name: '全部 5 家' }, ...config.portfolio_companies];
+        picker.innerHTML = opts.map(c => {
+          const active = state.selectedCompanyId === c.id ? 'active' : '';
+          return `<button type="button" data-cid="${esc(c.id)}" class="chip ${active}">${esc(c.name)}</button>`;
+        }).join('');
+
+        picker.querySelectorAll('.chip').forEach(btn => {
+          btn.addEventListener('click', () => {
+            state.selectedCompanyId = btn.dataset.cid;
+            renderPortfolioView();
+          });
+        });
+
+        const targets = state.selectedCompanyId === 'ALL'
+          ? config.portfolio_companies
+          : config.portfolio_companies.filter(c => c.id === state.selectedCompanyId);
+
+        document.getElementById('portfolioDetailContainer').innerHTML = targets.map(comp => {
+          const directHits = allItems.filter(it => it.companyId === comp.id);
+          const relatedHits = allItems.filter(it =>
+            it.relatedCompanyId === comp.id ||
+            (Array.isArray(it.relatedCompanyIds) && it.relatedCompanyIds.includes(comp.id))
+          );
+          return `
+            <div class="panel stack">
+              <div class="company-head">
+                <div>
+                  <div class="meta-row" style="margin-bottom: 2px;">
+                    <h3 class="company-title">${esc(comp.name)}</h3>
+                    <span class="muted">${esc(comp.fullName)}</span>
+                  </div>
+                  <span class="muted">核心赛道：${esc(comp.sector)}</span>
+                </div>
+                <span class="badge badge-soft">本体动态 ${directHits.length} 条 · 赛道关联 ${relatedHits.length} 条</span>
+              </div>
+
+              <div class="baseline-box">
+                <div class="baseline-head">
+                  <strong>最近一次重要公开里程碑基线（${esc(comp.baselineDate)}）</strong>
+                  <a href="${esc(safeUrl(comp.baselineUrl))}" target="_blank" rel="noopener noreferrer" class="source-link">查看基线出处 ↗</a>
+                </div>
+                <span class="muted" style="color: var(--text-secondary);">${esc(comp.baseline)}</span>
+              </div>
+
+              ${directHits.length > 0 ? `
+                <div class="stack-sm">
+                  <h4 class="section-label">企业本体已归档动态</h4>
+                  ${directHits.map(renderCardHTML).join('')}
+                </div>
+              ` : `<p class="muted" style="margin: 0;">当前已归档日期窗口内暂无新增企业本体公告，系统将于每日 08:30 持续自动监测。</p>`}
+
+              ${relatedHits.length > 0 ? `
+                <div class="stack-sm">
+                  <h4 class="section-label">同赛道高度关联参照动态</h4>
+                  ${relatedHits.map(renderCardHTML).join('')}
+                </div>
+              ` : ''}
+            </div>
+          `;
+        }).join('');
+      }
+
+      function initSummarySelectors() {
+        const ascDates = days.map(d => d.date).slice().sort();
+        document.getElementById('sumStartDate').innerHTML =
+          ascDates.map(d => `<option value="${esc(d)}" ${d === state.sumStart ? 'selected' : ''}>${esc(d)}</option>`).join('');
+        document.getElementById('sumEndDate').innerHTML =
+          ascDates.map(d => `<option value="${esc(d)}" ${d === state.sumEnd ? 'selected' : ''}>${esc(d)}</option>`).join('');
+      }
+
+      function buildSummaryMarkdown(items, startD, endD, scopeLabel) {
+        const lines = [
+          `# 已投项目与重点赛道动态阶段总结（${startD} 至 ${endD}）`,
+          `- **汇总范围**：${scopeLabel}`,
+          `- **收录核验动态总数**：${items.length} 条（其中重点关注 ${items.filter(i => i.importance === '重点关注').length} 条）`,
+          ''
+        ];
+        const grouped = {};
+        for (const it of items) {
+          grouped[it.track] = grouped[it.track] || [];
+          grouped[it.track].push(it);
+        }
+        for (const trackName of config.tracks) {
+          const list = grouped[trackName];
+          if (!list || !list.length) continue;
+          lines.push(`## 【${trackName}】（共 ${list.length} 条）`);
+          for (const it of list) {
+            const links = (it.sources || []).map(s => `[${s.label}](${s.url})`).join(' ｜ ');
+            lines.push(`- **[${it.date}] [${it.category}] ${it.title}**`);
+            lines.push(`  - 核心动态：${it.summary}`);
+            if (it.insight) lines.push(`  - 投研关注点：${it.insight}`);
+            lines.push(`  - 证据来源：${links}`);
+          }
+          lines.push('');
+        }
+        return lines.join('\n');
+      }
+
+      function renderSummaryView() {
+        let s = state.sumStart, e = state.sumEnd;
+        if (s > e) { const t = s; s = e; e = t; }
+        const items = allItems.filter(it => {
+          if (it.date < s || it.date > e) return false;
+          if (state.sumScope !== 'ALL' && it.track !== state.sumScope) return false;
+          return true;
+        });
+
+        document.getElementById('summaryKpiGrid').innerHTML = [
+          { label: '区间收录动态总数', val: `${items.length} 条` },
+          { label: '已投项目重大动态', val: `${items.filter(i => i.track === '已投项目').length} 条` },
+          { label: '资本与 BD 交易事件', val: `${items.filter(i => i.category === '资本与交易').length} 条` },
+          { label: '临床与监管审评进展', val: `${items.filter(i => i.category === '临床与监管审评').length} 条` }
+        ].map(k => `
+          <div class="kpi-card">
+            <div class="muted">${esc(k.label)}</div>
+            <div class="kpi-val mono">${esc(k.val)}</div>
+          </div>
+        `).join('');
+
+        const maxCat = Math.max(1, ...config.categories.map(c => items.filter(i => i.category === c).length));
+        document.getElementById('summaryCategoryBars').innerHTML =
+          `<strong style="font-size: 13px;">6 大事件类别分布统计</strong>` +
+          config.categories.map(cat => {
+            const cnt = items.filter(i => i.category === cat).length;
+            const pct = Math.round((cnt / maxCat) * 100);
+            return `
+              <div class="bar-row">
+                <span class="bar-label">${esc(cat)}</span>
+                <div class="bar-track"><div class="bar-fill" style="width: ${pct}%"></div></div>
+                <span class="bar-num mono">${cnt}</span>
+              </div>
+            `;
+          }).join('');
+
+        const scopeLabel = state.sumScope === 'ALL' ? '全部板块（已投项目 + CGT / 创新药 / AI）' : state.sumScope;
+        document.getElementById('summaryMarkdownBox').textContent = buildSummaryMarkdown(items, s, e, scopeLabel);
+      }
+
+      // Copy helper with fallback
+      async function copyText(text) {
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          await navigator.clipboard.writeText(text);
+          return;
+        }
+        const ta = document.createElement('textarea');
+        ta.value = text;
+        ta.style.position = 'fixed';
+        ta.style.opacity = '0';
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+      }
+
+      // Events
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.mode = btn.dataset.mode;
+          renderModeTabs();
+          if (state.mode === 'daily') renderDailyView();
+          if (state.mode === 'portfolio') renderPortfolioView();
+          if (state.mode === 'summary') renderSummaryView();
+        });
+      });
+
+      document.getElementById('dateSelect').addEventListener('change', e => setSelectedDate(e.target.value));
+      document.getElementById('btnPrevDay').addEventListener('click', () => {
+        const i = days.findIndex(d => d.date === state.selectedDate);
+        if (i >= 0 && i < days.length - 1) setSelectedDate(days[i + 1].date);
+      });
+      document.getElementById('btnNextDay').addEventListener('click', () => {
+        const i = days.findIndex(d => d.date === state.selectedDate);
+        if (i > 0) setSelectedDate(days[i - 1].date);
+      });
+
+      document.getElementById('searchInput').addEventListener('input', e => {
+        state.searchQuery = e.target.value;
+        renderDailyCards();
+      });
+
+      document.getElementById('btnToggleMobileCats').addEventListener('click', () => {
+        document.getElementById('categoryFilterWrap').classList.toggle('open');
+      });
+
+      document.getElementById('btnResetFilters').addEventListener('click', () => {
+        state.selectedTrack = 'ALL';
+        state.selectedCategory = 'ALL';
+        state.searchQuery = '';
+        document.getElementById('searchInput').value = '';
+        renderDailyCards();
+      });
+
+      document.getElementById('sumStartDate').addEventListener('change', e => { state.sumStart = e.target.value; renderSummaryView(); });
+      document.getElementById('sumEndDate').addEventListener('change', e => { state.sumEnd = e.target.value; renderSummaryView(); });
+      document.getElementById('sumTrackScope').addEventListener('change', e => { state.sumScope = e.target.value; renderSummaryView(); });
+
+      document.getElementById('btnCopyMd').addEventListener('click', async () => {
+        try {
+          await copyText(document.getElementById('summaryMarkdownBox').textContent);
+          const toast = document.getElementById('copyToast');
+          toast.classList.remove('hidden');
+          setTimeout(() => toast.classList.add('hidden'), 2200);
+        } catch (_) {}
+      });
+
+      document.getElementById('btnDownloadMd').addEventListener('click', () => {
+        const text = document.getElementById('summaryMarkdownBox').textContent;
+        const blob = new Blob([text], { type: 'text/markdown;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `投后与赛道动态总结_${state.sumStart}_至_${state.sumEnd}.md`;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+
+      document.getElementById('btnCopyUrl').addEventListener('click', async (e) => {
+        const btn = e.currentTarget;
+        try {
+          await copyText(location.href);
+          const prev = btn.textContent;
+          btn.textContent = '已复制链接';
+          setTimeout(() => { btn.textContent = prev; }, 2000);
+        } catch (_) {}
+      });
+
+      document.getElementById('btnToggleTheme').addEventListener('click', () => {
+        const root = document.documentElement;
+        const cur = root.getAttribute('data-theme');
+        const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        const next = cur ? (cur === 'dark' ? 'light' : 'dark') : (prefersDark ? 'light' : 'dark');
+        root.setAttribute('data-theme', next);
+      });
+
+      // Init
+      renderHeaderMeta();
+      initSummarySelectors();
+      renderModeTabs();
+      renderDailyView();
+    })();
+  </script>
+</body>
+</html>
