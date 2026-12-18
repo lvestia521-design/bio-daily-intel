@@ -1,5 +1,5 @@
 {
-  "generated_at_bjt": "2026-12-18 09:01 (北京时间)",
+  "generated_at_bjt": "2026-12-18 09:35 (北京时间)",
   "config": {
     "title": "投后项目与重点赛道 24h 动态归档看板",
     "schedule": "每天 08:30 (Asia/Shanghai)",
@@ -99,11 +99,11 @@
     {
       "date": "2026-12-18",
       "window": "2026-12-17 08:30 ~ 2026-12-18 08:30 (北京时间过去24h)",
-      "headline": "诺和诺德复方减重药 Glemway（CagriSema）获 FDA 批准；Tenaya 暂停 AAV 基因疗法后期自研寻求合作；晶泰科技签韩国 JW 五年 AI 实验室大单；Anthropic 洽谈 170 亿美元英伟达芯片债。",
+      "headline": "Anthropic 发布 Claude Conjectures 270 项生物学猜想并设 1 亿美元验证资助；诺和诺德复方减重药 Glemway 获 FDA 批准；Tenaya 暂停 AAV 基因疗法自研；Anthropic 洽谈 170 亿美元英伟达芯片债。",
       "portfolio_status": {
         "geruinong": {
           "hasUpdate": false,
-          "note": "过去24h无新增公开报道"
+          "note": "过去24h无新增公开报道（注：Anthropic 发布 Claude Conjectures 批量挖掘细菌/病毒基因组并发现新 RNA 引导 DNA 切割酶家族 FRIDGE，见下方 AI+医疗/制药卡片）"
         },
         "saiqiao": {
           "hasUpdate": false,
@@ -123,6 +123,35 @@
         }
       },
       "items": [
+        {
+          "id": "20261218-09",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "AI+医疗/制药",
+          "relatedCompanyIds": [
+            "geruinong"
+          ],
+          "entity": "Anthropic (Claude Conjectures)",
+          "category": "技术范式与学术突破",
+          "importance": "重点关注",
+          "title": "Anthropic 发布 Claude Conjectures 公开 270 项 AI 生物学新猜想，并设立最高 1 亿美元科研资助悬赏全球实验室验证",
+          "summary": "Anthropic 12 月 17 日宣布，过去两个月由分子生物学团队协作数千个 Claude 智能体扫描海量公开基因组与蛋白结构数据，从 230 万条候选线索中精选公开 270 项“Claude 猜想（Claude Conjectures）”，同步设立最高 1 亿美元资助计划面向全球高校及非营利实验室开放验证（单个获批项目获 12 万美元现金 + 10 万美元 Claude 算力额度，2027 年 1 月首周启动评审，须 6 个月内公开含阴性结果在内的实验数据）。猜想涵盖 4/8/16 碱基非经典遗传密码、约 60 项天然基因编辑器线索、人体病毒感染后异常 RNA 重剪接触发自免机制等；Anthropic 自有实验室已对其中 4 项给出初步湿实验支持（含全新 RNA 引导 DNA 切割酶家族 FRIDGE、疑似动物界首个自剪接蛋白等），并同日开源蛋白结构比对工具 VIA-align 与公开基因组数据库接口 mgdb。",
+          "insight": "【投后关联 · 格瑞农 / CGT 基因编辑】前沿大模型正从“蛋白结构预测”跨入“自主扫描跨物种基因组并生成原创科学假设 + 发现新型基因编辑酶/微生物工具”的 Agentic 科研新范式；尽管多数猜想尚待湿实验确证，但 Anthropic 直接出资 1 亿美元打通“AI 提出假设—全球学术界湿实验验证”闭环，将显著加速合成生物与新型基因编辑工具的源头供给。",
+          "sources": [
+            {
+              "label": "Anthropic 官方公告 (Claude Conjectures)",
+              "url": "https://www.anthropic.com/conjectures"
+            },
+            {
+              "label": "R&D World 深度报道",
+              "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+            },
+            {
+              "label": "36氪中文报道",
+              "url": "https://m.36kr.com/p/4116931555084289"
+            }
+          ]
+        },
         {
           "id": "20261218-01",
           "date": "2026-12-18",
