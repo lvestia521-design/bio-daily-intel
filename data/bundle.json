@@ -1,5 +1,5 @@
 {
-  "generated_at_bjt": "2026-12-18 00:11 (北京时间)",
+  "generated_at_bjt": "2026-12-18 09:01 (北京时间)",
   "config": {
     "title": "投后项目与重点赛道 24h 动态归档看板",
     "schedule": "每天 08:30 (Asia/Shanghai)",
@@ -96,6 +96,202 @@
     ]
   },
   "days": [
+    {
+      "date": "2026-12-18",
+      "window": "2026-12-17 08:30 ~ 2026-12-18 08:30 (北京时间过去24h)",
+      "headline": "诺和诺德复方减重药 Glemway（CagriSema）获 FDA 批准；Tenaya 暂停 AAV 基因疗法后期自研寻求合作；晶泰科技签韩国 JW 五年 AI 实验室大单；Anthropic 洽谈 170 亿美元英伟达芯片债。",
+      "portfolio_status": {
+        "geruinong": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "saiqiao": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：海外基因治疗药企 Tenaya 暂停自有管线后期投入寻求合作，折射中小型 CGT 后期资金压力，见下方赛道卡片）"
+        },
+        "shize": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（投资界12月17日转载前一日D轮逾3亿元融资已自动去重，并补充记录完整跟投方名单至追踪台账）"
+        },
+        "qingpu": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "tianzhuchangyun": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：人民日报今日头版解读22省医保个账零售药店白名单与耗材边界，见下方政策卡片）"
+        }
+      },
+      "items": [
+        {
+          "id": "20261218-01",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "创新药",
+          "entity": "诺和诺德 (Novo Nordisk) / FDA",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "诺和诺德复方减重药 Glemway（CagriSema）获 FDA 批准，全球首个 GLP-1/胰淀素双通路疗法定于 2027 年 1 月上市",
+          "summary": "美国 FDA 正式批准诺和诺德每周一次皮下注射的固定复方减重药 Glemway®（司美格鲁肽 + 长效胰淀素类似物 cagrilintide，最高 2.4mg/2.4mg）用于成人肥胖及伴合并症超重人群长期体重管理。关键 III 期 REDEFINE 1（68 周、3417 例）显示依从治疗口径平均减重 22.7%（意向治疗口径 20.4%，安慰剂 2.3%），23.1% 受试者减重 ≥30%，且成为首个将“躯体功能改善”写入 FDA 说明书的减重药（IWQOL-Lite-CT 改善约较安慰剂翻倍）。诺和诺德预计 2027 年 1 月初经 Novocare®、远程医疗及零售药房在美上市（Endpoints 报道现金自费首剂 149 美元、后续 299 美元）。",
+          "insight": "全球减重赛道正式由单一 GLP-1/GIP 迈入“肠促胰素 + 胰淀素（Amylin）”新复方时代；不过此前 CagriSema 在 84 周头对头试验中减重 20.2% 略逊于礼来 Zepbound 的 23.6%，2027 年商业化放量将高度考验诺和诺德的定价策略与渠道执行。",
+          "sources": [
+            {
+              "label": "诺和诺德美国官方公告",
+              "url": "https://www.novonordisk-us.com/media/press-releases/fda-approves-glemway-obesity.html"
+            },
+            {
+              "label": "GlobeNewswire 全球官方通稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/17/3424107/0/en/fda-approves-novo-s-glemway-cagrisema-the-first-dual-glp-1-and-amylin-peptide-combination-treatment-for-weight-loss.html"
+            },
+            {
+              "label": "FiercePharma 审评详报",
+              "url": "https://www.fiercepharma.com/pharma/cagrisema-becomes-glemway-novo-fda-nod-brings-amylin-combo-approach-obesity"
+            }
+          ]
+        },
+        {
+          "id": "20261218-02",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "创新药",
+          "entity": "百济神州 / 安进 (Amgen) / CDE",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "百济神州/安进 DLL3×CD3 双抗塔拉妥单抗在华申报新适应症上市，拟进军广泛期小细胞肺癌一线维持治疗",
+          "summary": "国家药监局药审中心（CDE）12 月 17 日显示，百济神州与安进联合申报的 DLL3×CD3 双特异性 T 细胞衔接器（TCE）注射用塔拉妥单抗新适应症上市申请获受理，据 Insight 数据库推测指向广泛期小细胞肺癌（ES-SCLC）一线维持治疗。关键 III 期 DeLLphi-305 研究显示，塔拉妥单抗联合度伐利尤单抗较单药将中位总生存期（mOS）由 12.7 个月显著延长至 21.1 个月（死亡风险降低 58%），中位 PFS 由 1.9 个月提升至 7.4 个月（进展或死亡风险降低 66%），脑转移及肝转移等高危亚组均一致获益。",
+          "insight": "塔拉妥单抗此前已在华斩获 ES-SCLC 二线及三线及以上适应症，本次凭借大幅 OS 获益冲刺一线维持治疗，有望重塑小细胞肺癌一线标准方案，也验证了实体瘤 TCE 双抗正向更前线大适应症快速渗透。",
+          "sources": [
+            {
+              "label": "中国药促会 / Insight 数据库",
+              "url": "https://www.phirda.com/artilce_44621.html?module=trackingCodeGenerator"
+            }
+          ]
+        },
+        {
+          "id": "20261218-03",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "CGT",
+          "relatedCompanyIds": [
+            "saiqiao",
+            "shize"
+          ],
+          "entity": "Tenaya Therapeutics (NASDAQ: TNYA)",
+          "category": "投后治理与风险预警",
+          "importance": "重点关注",
+          "title": "基因治疗药企 Tenaya 暂停自有 AAV 管线后期投入并寻求对外合作，内部资源全面转向小分子 TN-301",
+          "summary": "美国基因治疗公司 Tenaya Therapeutics 12 月 17 日宣布管线战略重排：尽管其两款心肌病 AAV 基因疗法 TN-201（MYBPC3-HCM，6 例受试者左心室质量指数下降 10%–37%、全部改善至 NYHA I 级，FDA 认可重度儿童单臂传统批准路径）与 TN-401（PKP2-ARVC，两队列室性早搏平均降幅 46% 与 29%，FDA 支持无缝 III/IV 期及 PVC 替代终点加速审批）均获积极临床与监管反馈，但鉴于后期确证性临床与生产规模成本高企，公司决定停止内部推进这两款基因疗法的后期开发并寻求合作伙伴接盘，集中资金推进小分子 HDAC6 抑制剂 TN-301 于 2027 年下半年进入 II 期。",
+          "insight": "【投后关联 · 赛桥生物 / 士泽生物】继前一日 Capricor 裁员近 50% 后，Tenaya 再次折射海外中小型 CGT 药企即使拿到积极早期数据与 FDA 路径，仍难以独自承担后期临床与大规模生产投入；提示 CGT 上游装备耗材（赛桥）需重点跟踪客户临床阶段结构与大药企/CDMO 需求韧性，亦凸显通用型细胞疗法规模降本与融资节奏管理（士泽）的重要性。",
+          "sources": [
+            {
+              "label": "BioSpace / GlobeNewswire 官方公告",
+              "url": "https://www.biospace.com/press-releases/tenaya-announces-clinical-stage-portfolio-prioritization-positive-data-and-regulatory-feedback-inform-late-stage-development-of-gene-therapy-programs-focused-on-advancing-tn-301-small-molecule-into-phase-2"
+            },
+            {
+              "label": "Endpoints News 行业追踪",
+              "url": "https://endpoints.news/zealand-halts-an-obesity-trial-tenaya-stops-gene-therapies-antimicrobial-deals/"
+            }
+          ]
+        },
+        {
+          "id": "20261218-04",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "CGT",
+          "entity": "宾夕法尼亚大学医学院 / Atsena Therapeutics",
+          "category": "技术范式与学术突破",
+          "importance": "重要",
+          "title": "宾大与 Atsena 在《JAMA Ophthalmology》发表遗传性失明基因疗法 ATSN-101 三年数据：高剂量组暗光视力持续提升 100 倍",
+          "summary": "宾夕法尼亚大学 Perelman 医学院与 Atsena Therapeutics 12 月 17 日在《JAMA Ophthalmology》发表 I/II 期临床试验 3 年随访结果（N=15）：针对 GUCY2D 突变致 1 型莱伯先天性黑蒙（LCA1，全球约 2 万名患者），单次视网膜下注射基因增补疗法 ATSN-101 未出现疗法相关严重不良事件，高剂量组多数受试者在治疗 3 年后仍保持较基线平均 100 倍的暗光视力敏感度改善。团队披露纳入 30 名患者的随机对照 III 期注册临床将于未来数月内启动。",
+          "insight": "遗传性视网膜疾病基因增补领域此前仅 1 款疗法获 FDA 批准，ATSN-101 给出 3 年持续百倍视敏度改善的持久性实证，显著提升眼科局部递送 AAV 疗法冲刺注册临床及向其他隐性遗传眼病外推的确定性。",
+          "sources": [
+            {
+              "label": "宾夕法尼亚大学医学院官方公报",
+              "url": "https://www.pennmedicine.org/news/vision-remains-100x-better-three-years-after-gene-therapy"
+            }
+          ]
+        },
+        {
+          "id": "20261218-05",
+          "date": "2026-12-18",
+          "event_date": "2026-12-16",
+          "track": "AI+医疗/制药",
+          "entity": "晶泰科技 (XtalPi) / 韩国 JW Holdings",
+          "category": "商业化与集采准入",
+          "importance": "重点关注",
+          "title": "晶泰科技与韩国 JW Holdings 达成五年战略合作，推动 AI 自主合成实验室平台在韩规模化商业出海",
+          "summary": "据中新网 12 月 17 日报道，深圳晶泰科技宣布与韩国老牌制药集团控股平台 JW Holdings 达成五年战略合作。双方合作由 2023 年靶向 STAT6 小分子单点研发升级为区域市场规模化商业推广：JW Holdings 将作为韩国本地商业伙伴，依托本土客户网络推广晶泰科技 AI 驱动的自主合成实验室系统及相关 AI 制药服务，并从生物医药延伸至化工与先进材料研发场景。JW 初步测算韩国自动化化学与智能实验室市场规模约 500 亿韩元（约 3800 万美元）。",
+          "insight": "国产头部 AI 制药企业正加速从“按管线收研发服务费”迈向“AI + 机器人自主实验室基础设施整套输出”，借力海外本土药企渠道切入高标准医药与材料实验室自动化市场，商业模式具备更强可复制性。",
+          "sources": [
+            {
+              "label": "中国新闻网广东新闻",
+              "url": "http://www.gd.chinanews.com.cn/2026/2026-12-17/451264.shtml"
+            }
+          ]
+        },
+        {
+          "id": "20261218-06",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "AI+医疗/制药",
+          "entity": "John Snow Labs",
+          "category": "技术范式与学术突破",
+          "importance": "重要",
+          "title": "医疗 AI 企业 John Snow Labs 临床垂类模型在斯坦福 MedHELM 评测超越通用巨头，百万病历推理成本压至 10 美元内",
+          "summary": "医疗健康 AI 企业 John Snow Labs 12 月 17 日公布 2026 年度临床 AI 评测与平台进展：其垂类模型 Medical LLM Medium 在斯坦福大学 MedHELM 临床 AI 基准测试中平均分位列第一，超越 OpenAI、Anthropic 及 Google 旗舰通用模型；轻量化 Medical DM Nano 处理单份病历约 24 毫秒，每百万份病历 GPU 成本低于 10 美元；临床隐私脱敏工具较 OpenAI 隐私过滤器多识别 54% 受保护健康信息（PHI）且 CPU 提速 5.8 倍，并推出面向 FDA 审评级真实世界证据（RWE）的本地化患者旅程分析平台。",
+          "insight": "临床医疗 AI 商业化正加速从“拼通用大模型参数”转向“内网私有部署 + 极低推理成本 + 监管级可审计 RWE 证据链”，高合规垂类小模型在医院与药企数据治理中的替代优势持续放大。",
+          "sources": [
+            {
+              "label": "GlobeNewswire 官方通稿",
+              "url": "https://www.globenewswire.com/news-release/2026/12/17/3423667/0/en/john-snow-labs-outperforms-frontier-ai-models-on-clinical-tasks-advancing-healthcare-ai-innovation-in-2026.html"
+            }
+          ]
+        },
+        {
+          "id": "20261218-07",
+          "date": "2026-12-18",
+          "event_date": "2026-12-18",
+          "track": "创新药",
+          "relatedCompanyIds": [
+            "tianzhuchangyun"
+          ],
+          "entity": "国家医保局 / 人民日报",
+          "category": "产业政策与监管风向",
+          "importance": "重要",
+          "title": "全国已有 22 省份明确医保个账零售药店支付边界，严禁“械字号”马甲产品并将白名单纳入医保飞检核心依据",
+          "summary": "《人民日报》12 月 18 日头版权威解读国家医保局基金监管司口径：截至 12 月全国医保工作会议，已有 22 个省份明确职工医保个人账户在定点零售药店的支付边界（白名单制度）。白名单原则上覆盖正式获批上市的化学药、生物制品、中成药及强治疗属性器械耗材（如福建正面清单纳入脑机接口医疗器械与医用动力外骨骼机器人），明确禁止化妆品、保健品、低医疗作用“械字号”马甲产品及消费级智能穿戴设备刷卡支付；各地白名单实施后将成为医保飞行检查判定违规的重要依据。",
+          "insight": "【投后关联 · 天助畅运】医保基金监管持续“清退非医疗套刷、严控泛消费械字号”，支付资源进一步向真创新药械与高临床价值的严肃医疗/手术耗材集中，长期利好专注临床刚需的合规械企。",
+          "sources": [
+            {
+              "label": "人民日报（2026年12月18日 第01版）",
+              "url": "http://paper.people.com.cn/rmrb/pc/content/202612/18/content_30197483.html"
+            }
+          ]
+        },
+        {
+          "id": "20261218-08",
+          "date": "2026-12-18",
+          "event_date": "2026-12-17",
+          "track": "AI全行业重磅",
+          "entity": "Anthropic / NVIDIA / Apollo / Blackstone / 高盛",
+          "category": "资本与交易",
+          "importance": "重点关注",
+          "title": "【AI全行业精选】Anthropic 被曝洽谈约 170 亿美元专项债务融资采购英伟达芯片，成英伟达 5000 亿美元算力金融平台首单",
+          "summary": "据彭博社及多家外媒 12 月 17 日报道，Anthropic 正与 Apollo Global Management、黑石集团（Blackstone）及高盛（Goldman Sachs）洽谈约 170 亿美元债务融资方案，资金将专项用于采购英伟达（NVIDIA）AI 芯片。该笔潜在交易将是英伟达 2026 年早些时候宣布的 5000 亿美元算力融资合作平台下的首个项目。消息传出当日，英伟达盘前涨 4.8%、Apollo 股价飙升 7%，带动纳斯达克收涨 1.8%。",
+          "insight": "头部前沿 AI 厂商的算力军备竞赛正由股权融资全面迈向百亿美元级私募信贷/结构化债市，芯片原厂深度绑定的结构化融资虽打开资金天花板，也引发华尔街对“循环融资（circular financing）”与杠杆风险的密集审视。",
+          "sources": [
+            {
+              "label": "Quartz 交易时间线与分析",
+              "url": "https://qz.com/how-anthropic-got-to-a-17-billion-loan-for-nvidia-chips-a-timeline"
+            },
+            {
+              "label": "Disruption Banking 专题报道",
+              "url": "https://www.disruptionbanking.com/2026/12/17/anthropic-in-early-talks-for-17-billion-nvidia-chip-financing-under-500-billion-platform/"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-17",
       "window": "2026-12-16 22:30 ~ 2026-12-17 22:30 (最新过去24h)",
