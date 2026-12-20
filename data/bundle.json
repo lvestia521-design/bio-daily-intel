@@ -1,5 +1,5 @@
 {
-  "generated_at_bjt": "2026-12-19 08:34 (北京时间)",
+  "generated_at_bjt": "2026-12-20 08:34 (北京时间)",
   "config": {
     "title": "投后项目与重点赛道 24h 动态归档看板",
     "schedule": "每天 08:30 (Asia/Shanghai)",
@@ -96,6 +96,242 @@
     ]
   },
   "days": [
+    {
+      "date": "2026-12-20",
+      "window": "2026-12-19 08:30 ~ 2026-12-20 08:30 (北京时间过去24h)",
+      "headline": "全国药品联盟单抗国采“2号文”正式发布（340.8亿元市场、价格边界收紧至1.5倍）；Hansa Biopharma 因第三方 CDMO CGMP 缺陷遭 FDA CRL 且次日获 EMA 受理；Enveda 联手 Anthropic 用 Claude 起草 IND 获 FDA 无障碍放行；世界人工智能合作组织在上海正式实体化运行。",
+      "portfolio_status": {
+        "geruinong": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：工信部官方解读《生物制造产业发展“十五五”规划》并披露产业规模超万亿元，直接利好噬菌体生物制造中试与产业化，见下方政策卡片）"
+        },
+        "saiqiao": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：Hansa 因第三方工厂 CGMP 缺陷遭 FDA CRL、工信部点名细胞库全链条可追溯、Eledon 获 2000 万美元胰岛细胞移植免疫耐受资助，见下方卡片）"
+        },
+        "shize": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：Eledon 胰岛细胞移植免疫耐受方案获 2000 万美元资助、Serina 公布帕金森病长效制剂 Ib 期早期数据、Hansa CDMO 合规遭 FDA CRL，见下方卡片）"
+        },
+        "qingpu": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道"
+        },
+        "tianzhuchangyun": {
+          "hasUpdate": false,
+          "note": "过去24h无新增公开报道（注：单抗国采正式规则强化双锚点与产能前置约束、北京经开区提出首购/订购加速高端器械入院，见下方卡片）"
+        }
+      },
+      "items": [
+        {
+          "id": "20261220-01",
+          "date": "2026-12-20",
+          "event_date": "2026-12-18",
+          "track": "创新药",
+          "relatedCompanyIds": [
+            "tianzhuchangyun"
+          ],
+          "entity": "全国单抗类制剂联盟采购办公室 / 复宏汉霖 / 百奥泰 / 信达生物",
+          "category": "商业化与集采准入",
+          "importance": "重点关注",
+          "title": "单抗国采正式规则（“2号文”）发布：340.8 亿元市场 12 月 29 日合肥报价，双锚点边界由 1.8 倍收紧至 1.5 倍",
+          "summary": "12 月 18 日深夜发布、12 月 19 日晚财联社全面披露的《全国药品联盟集中带量采购（单克隆抗体类）》正式文件（“2号文”）敲定企业将于 12 月 29 日在安徽合肥现场报价。本轮覆盖阿达木单抗、贝伐珠单抗、地舒单抗、利妥昔单抗、曲妥珠单抗、托珠单抗、英夫利西单抗 7 个通用名（8 品种、15 品规），2025 年合计销售额约 340.8 亿元（贝伐 147 亿、曲妥 86.2 亿、利妥昔 52.7 亿）。规则延续双锚点机制但将常规中选价差边界由第 12 批国采的 1.8 倍收紧至 1.5 倍；低于第二锚点企业中选不带量且计入入围名额；参照药适用规则四（熔断锚点 2 倍内视同中选不带量）；首年约定采购量与适应症覆盖度、2025 年医保结算量及 2027 年国内最大供应产能声明（上限 70%）直接挂钩，波及复宏汉霖（4 款产品，汉曲优占收 44.47%）、百奥泰（3 款占收 87.29%）与信达生物。",
+          "insight": "【投后关联 · 天助畅运】“畸高价不中选、畸低价不带量”以及将 2027 年供应产能与历史医保结算量前置挂钩，已从化药延伸至高壁垒单抗生物药，并正演变为全国药械集采统一治理范式，长期利好临床基础扎实、产能与合规交付能力过硬的高值耗材与生物药龙头。",
+          "sources": [
+            {
+              "label": "财联社详报",
+              "url": "https://www.cls.cn/detail/2566846"
+            },
+            {
+              "label": "虎嗅规则解析",
+              "url": "https://www.huxiu.com/article/4914980.html"
+            }
+          ]
+        },
+        {
+          "id": "20261220-02",
+          "date": "2026-12-20",
+          "event_date": "2026-12-19",
+          "track": "创新药",
+          "relatedCompanyIds": [
+            "saiqiao",
+            "shize"
+          ],
+          "entity": "Hansa Biopharma / 美国 FDA / 欧洲 EMA / SERB Pharmaceuticals",
+          "category": "投后治理与风险预警",
+          "importance": "重点关注",
+          "title": "Hansa 肾移植脱敏生物药 imlifidase 因第三方 CDMO 设施 CGMP 缺陷遭 FDA 完整回复函（CRL），次日获 EMA 完整上市许可受理并触发 500 万欧元里程碑",
+          "summary": "欧洲中部时间 12 月 18 日 23:40（北京时间 12 月 19 日 06:40），瑞典生物制药公司 Hansa Biopharma 公告其高致敏肾移植脱敏生物药（IgG 降解酶）imlifidase 的 BLA 收到 FDA 完整回复函（CRL）。FDA 未提出任何临床安全性或有效性缺陷，亦未要求补做临床，唯一拒批原因为审评后期现场检查一家第三方生产设施时发现 CGMP 合规缺陷；公司将尽快申请 FDA Type A 会议明确整改路径（现金储备可支撑至 2028 年）。同日（12 月 19 日），Hansa 宣布欧洲 EMA 正式受理 Idefirix 转标准上市许可申请（CHMP 审评定于 12 月 28 日启动），触发合作伙伴 SERB Pharmaceuticals 支付 500 万欧元里程碑付款。",
+          "insight": "【投后关联 · 赛桥生物 / 士泽生物】imlifidase 亦广泛探索用于基因治疗给药前清除抗衣壳抗体；此次临床达标却在 PDUFA 临门一脚因第三方 CDMO 设施检查折戟，警示出海生物药与 CGT 管线（士泽）须前置锁定 CDMO 审计合规与备选产线，也印证全封闭自动化细胞制备装备（赛桥）降低人工干预与 GMP 偏差风险的底层价值。",
+          "sources": [
+            {
+              "label": "Hansa Biopharma FDA CRL 官方公告",
+              "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-receives-complete-response-letter-from-fda-regarding-imlifidase-for-the-desensitization-of-highly-sensitized-kidney-transplant-patients/"
+            },
+            {
+              "label": "Hansa Biopharma EMA 受理官方公告",
+              "url": "https://www.hansabiopharma.com/media/press-releases/2026/hansa-biopharma-announce-successful-ema-validation-of-application-for-full-marketing-authorization-of-idefirix-in-europe/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-03",
+          "date": "2026-12-20",
+          "event_date": "2026-12-18",
+          "track": "AI+医疗/制药",
+          "entity": "Enveda / Anthropic (Claude) / 美国 FDA",
+          "category": "技术范式与学术突破",
+          "importance": "重点关注",
+          "title": "Enveda 联手 Anthropic 用 Claude 起草核心 IND 文件，酒精性肝病首创新药 ENV-096 获 FDA 无临床暂停一次性放行",
+          "summary": "AI 制药独角兽 Enveda 宣布其 PRISM 平台两年多内送入临床的第四款首创口服小分子 ENV-096（抑制 NLRP3 炎症小体及 IL-1β/TNFα/IL-23/TL1A 等多细胞因子，主攻尚无获批药物的酒精性肝病 ALD）已获 FDA IND 一次性无临床暂停放行并完成 I 期首例给药。该案例成为行业首批公开披露由前沿大模型起草核心文档并过审的 IND：Enveda 与 Anthropic 合作让 Claude 基于毒理、生物分析与 PK 结构化数据层撰写《研究者手册（IB）》，经质量与临床团队逐源核验仅检出 1 处微小单位换算误差；同期 Claude 将 Module 2 摘要初稿撰写从约 3 个月压缩至 4 小时，其 CMC 批记录审阅工具在 1061 页 II 期生产批记录测试中检出全部 11 项人工问题并多发现 7 项，总审阅耗时下降 89%（近 26 小时缩至不足 3 小时）且零幻觉。",
+          "insight": "继 Anthropic 推出 Claude Conjectures 切入上游假说发现后，大模型已进一步打通“分子发现 → IND 监管文档起草 → CMC 批记录质控”这一最严合规的研发中下游环节，为创新药企从 PCC 到 FIH 的提速降本提供可验证样板。",
+          "sources": [
+            {
+              "label": "BioSpace / Business Wire 原文通稿",
+              "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials"
+            },
+            {
+              "label": "FirstWord Pharma 报道",
+              "url": "https://firstwordpharma.com/story/8584977"
+            },
+            {
+              "label": "Endpoints News 独家专访摘要",
+              "url": "https://endpoints.news/enveda-ceo-on-anthropic-partnership-using-ai-in-ind-filing/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-04",
+          "date": "2026-12-20",
+          "event_date": "2026-12-18",
+          "track": "CGT",
+          "relatedCompanyIds": [
+            "shize",
+            "saiqiao"
+          ],
+          "entity": "Eledon Pharmaceuticals / Breakthrough T1D",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "Eledon 获 Breakthrough T1D 最高 2000 万美元非稀释资助，推进抗 CD40L 抗体 tegoprubart 用于 1 型糖尿病胰岛细胞移植注册临床",
+          "summary": "Eledon Pharmaceuticals（NASDAQ: ELDN）宣布与全球 1 型糖尿病研究机构 Breakthrough T1D 达成最高 2000 万美元里程碑式资助协议（含 200 万美元首付；仅在 FDA 获批及达成净销售额门槛后分期偿付上限 8000 万美元），用于推进近期获 FDA 批准的由公司发起的胰岛细胞移植注册路径临床试验。此前芝加哥大学医学中心研究者发起试验显示，以抗 CD40L 抗体 tegoprubart 替代传统肾毒性他克莫司作为核心免疫抑制剂后，全部 12 例接受胰岛细胞移植的 1 型糖尿病患者实现 100% 脱离外源胰岛素，移植胰岛功能稳定维持最长近 22 个月且无肾毒性或排斥反应。",
+          "insight": "【投后关联 · 士泽生物 / 赛桥生物】无他克莫司靶向免疫耐受方案正在攻克异体细胞移植（涵盖供体胰岛与未来通用型 iPSC 衍生细胞替代疗法）的免疫排斥与长期毒副反应瓶颈，若注册临床兑现，将显著拓宽细胞治疗的临床可及人群。",
+          "sources": [
+            {
+              "label": "Eledon 官方投资者公告",
+              "url": "https://ir.eledon.com/news-releases/news-release-details/eledon-pharmaceuticals-announces-20-million-funding-commitment"
+            },
+            {
+              "label": "Breakthrough T1D 官方通稿",
+              "url": "https://www.breakthrought1d.org/for-the-media/press-releases/eledon-pharmaceuticals-announces-up-to-20-million-funding-commitment-from-breakthrough-t1d-to-advance-tegoprubart-in-islet-cell-transplantation-for-people-living-with-type-1-diabetes/"
+            },
+            {
+              "label": "GlobeNewswire 原文",
+              "url": "https://www.globenewswire.com/news-release/2026/12/18/3424599/0/en/eledon-pharmaceuticals-announces-up-to-20-million-funding-commitment-from-breakthrough-t1d-to-advance-tegoprubart-in-islet-cell-transplantation-for-people-living-with-type-1-diabet.html"
+            }
+          ]
+        },
+        {
+          "id": "20261220-05",
+          "date": "2026-12-20",
+          "event_date": "2026-12-18",
+          "track": "创新药",
+          "entity": "Jupiter Neurosciences (JUNS) / Vibes Therapeutics / Ikarian Capital",
+          "category": "资本与交易",
+          "importance": "重点关注",
+          "title": "Jupiter Neurosciences 全股票收购自免抗体新锐 Vibes Therapeutics 并同步完成 8000 万美元超额认购私募，重仓长效抗 CD122 抗体 VBX-101",
+          "summary": "据 SEC 8-K 文件（Exhibit 99.1），纳斯达克上市公司 Jupiter Neurosciences 宣布全股票收购由 Ikarian Capital 孵化的自免抗体公司 Vibes Therapeutics，并同步完成由 Ikarian Capital 领投、Affinity Asset Advisors、Woodline Partners 等跟投的 8000 万美元超额认购优先股私募（预计 12 月 21 日交割，现金流可支撑运营至 2029 年；全面转股后新投资人占 61.54%、Vibes 原股东占 35.77%）。合并公司将重点推进每 8～12 周皮下给药一次的长效抗 CD122 抗体 VBX-101（阻断致病性 IL-2/IL-15 信号并保留调节性 T 细胞），预计 2027 年底启动自免皮科与消化道疾病首次人体临床。",
+          "insight": "紧随前日 Airfield Bio 完成 2.85 亿美元自免双抗 A 轮后，海外医疗基金再度以“借壳并购 + 大额 PIPE”重仓长效低频给药自免抗体，印证皮肤/消化道自免长效迭代管线在 2027 年的资本高景气度。",
+          "sources": [
+            {
+              "label": "美国 SEC EDGAR 8-K Exhibit 99.1 原文",
+              "url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226057454/ex99-1.htm"
+            },
+            {
+              "label": "BioPharmCatalyst 交易简报",
+              "url": "https://www.biopharmcatalyst.com/news/2026/biotech-news-december-18-2026-jupiter-juns-acquires-vibes-with-80m-financing-eledon-eldn-secures-up-to-20m-from-breakthrough-t1d"
+            }
+          ]
+        },
+        {
+          "id": "20261220-06",
+          "date": "2026-12-20",
+          "event_date": "2026-12-18",
+          "track": "创新药",
+          "relatedCompanyIds": [
+            "shize"
+          ],
+          "entity": "Serina Therapeutics / 美国 FDA",
+          "category": "临床与监管审评",
+          "importance": "重要",
+          "title": "Serina 公布帕金森病长效皮下制剂 SER-252 注册性 Ib 期早期数据：8/12 例单针转“完全开期”（中位 11 小时），拟向 FDA 申请更高剂量",
+          "summary": "据 SEC 8-K 公告（12 月 18 日递交）及 Clinical Trial Vanguard 12 月 19 日报道，Serina Therapeutics 公布其基于 POZ 高分子缓释平台的皮下阿扑吗啡长效制剂 SER-252 在晚期帕金森病注册性 Ib 期前两个单次递增剂量队列的非盲结果：12 例受试者中 8 例单针后由“关期”转为“完全开期”（6 例在 2 小时内起效），应答者在不服常规帕金森药情况下中位“开期”持续 11 小时（最长 48 小时）。疗法总体耐受良好（1 例一过性心动过缓自行缓解，独立安全委员会无异议），公司拟于 2026 年底前申请 FDA Type D 会议评估更高剂量（期间暂停新队列给药约 2～3 个月），顶线数据预计 2027 年 Q4 读出。",
+          "insight": "【投后关联 · 士泽生物】SER-252 瞄准替代体外泵的对症长效给药，单针维持约半日仍需反复注射；相较之下，士泽生物刚获 FDA RMAT 认定的通用型 iPSC 多巴胺能神经细胞疗法 XS411 代表一次移植长效再生修复路线，可作为晚期帕金森病临床价值对照标尺。",
+          "sources": [
+            {
+              "label": "美国 SEC EDGAR 8-K 公告原文",
+              "url": "https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/ser-20261217.htm"
+            },
+            {
+              "label": "BioSpace / GlobeNewswire 通稿",
+              "url": "https://www.biospace.com/press-releases/serina-therapeutics-reports-positive-unblinded-results-from-first-two-single-dose-cohorts-of-ser-252-registrational-study-in-advanced-parkinsons-disease"
+            },
+            {
+              "label": "Clinical Trial Vanguard 临床详报",
+              "url": "https://www.clinicaltrialvanguard.com/news/ser-252-shows-tolerability-in-phase-1b-serina-to-seek-fda-meeting-serina-to-seek-fda-meeting/"
+            }
+          ]
+        },
+        {
+          "id": "20261220-07",
+          "date": "2026-12-20",
+          "event_date": "2026-12-19",
+          "track": "CGT",
+          "relatedCompanyIds": [
+            "geruinong",
+            "saiqiao",
+            "tianzhuchangyun"
+          ],
+          "entity": "工业和信息化部 / 北京经开区 (BioPark)",
+          "category": "产业政策与监管风向",
+          "importance": "重要",
+          "title": "工信部解读《生物制造产业发展“十五五”规划》（产业规模超万亿元）叠加北京经开区冲刺 2030 年 2000 亿 BioPark，聚焦 CGT、AI 垂类大模型与细胞全链条追溯",
+          "summary": "12 月 19～20 日，工信部首次面向社会官方解读《生物制造产业发展“十五五”规划》（央视网/中国网 12 月 20 日报道我国生物制造产业规模已超万亿元），明确 2030 年推动生物制造成为重要生产方式，加快技术装备攻关、深化 AI 垂类大模型融合、分类培育中试平台，并重点指出建立细胞库编号与功能细胞来源/批次/质检全链条追溯体系。同日（12 月 19 日），北京经开区发布 2030 年生物技术和大健康产业规模超 2000 亿元目标（医药工业产值超 1500 亿、获批创新药 14 个及创新器械 20 个），在 5.5 平方公里 BioPark 主攻 CGT、ADC、高端器械与共享黑灯实验室，探索分段生产并通过市区首购/订购加速创新药械入院。",
+          "insight": "【投后关联 · 格瑞农 / 赛桥生物 / 天助畅运】万亿生物制造中试与装备政策直指噬菌体生物制造（格瑞农）；政策点名细胞库全链条可追溯与黑灯实验室精准利好全封闭自动化制备系统（赛桥）；北京经开区首购/订购入院机制亦对北京本土高值外科耗材企业（天助畅运）构成区域准入利好。",
+          "sources": [
+            {
+              "label": "中国网 / 央视网（生物制造“十五五”规划解读）",
+              "url": "http://news.china.com.cn/2026-12/20/content_118821184.shtml"
+            },
+            {
+              "label": "科技日报（北京经开区 2000 亿大健康规划）",
+              "url": "https://www.stdaily.com/web/gdxw/2026-12/19/content_632950.html"
+            }
+          ]
+        },
+        {
+          "id": "20261220-08",
+          "date": "2026-12-20",
+          "event_date": "2026-12-19",
+          "track": "AI全行业重磅",
+          "entity": "世界人工智能合作组织 (WAICO) / 中华人民共和国外交部",
+          "category": "产业政策与监管风向",
+          "importance": "重点关注",
+          "title": "【AI全行业精选】世界人工智能合作组织（WAICO）在上海正式投入实体化运行，全球 AI 治理与安全护栏步入硬约束期",
+          "summary": "2026 年 12 月 19 日，外交部长王毅在上海出席世界人工智能合作组织理事会全体会议并宣布，世界人工智能合作组织正式投入实体化运行。中方明确四项主张：与联合国框架下 AI 治理进程相辅相成、构建协商一致的全球规则；共建开源生态推动 AI 深入真实产业场景；强化技术监测、风险预警与应急响应，构筑安全可控的政策框架与技术护栏；通过技术援助与联合研究促进技术普惠。同期（12 月 19 日），美国四州起诉九大 AI 开发商一案（见 12 月 17 日归档）公开前安全研究员宣誓证词，前 OpenAI 研究员 Tomek Korbak 等指称内部曾优先模型发布进度并淡化 GPT-5.6 Sol 与 GPT-6 Astra 的监控风险。",
+          "insight": "多边国际治理机构落地上海与美国司法层面吹哨证词同日出现，显示全球前沿 AI 竞争正进入“开源产业落地”与“安全合规护栏”双轨硬约束期，涉及生物安全、临床辅助与制药合规的模型评测标准将持续抬升。",
+          "sources": [
+            {
+              "label": "中华人民共和国外交部官方公告",
+              "url": "https://www.mfa.gov.cn/web/wjdt_674879/wjbxw_674885/202612/t20261219_12082981.shtml"
+            },
+            {
+              "label": "WUSF / NPR（同日美国四州诉讼前员工证词报道）",
+              "url": "https://www.wusf.org/2026-12-19/former-employees-say-openai-and-anthropic-prioritized-winning-over-safety"
+            }
+          ]
+        }
+      ]
+    },
     {
       "date": "2026-12-19",
       "window": "2026-12-18 08:30 ~ 2026-12-19 08:30 (北京时间过去24h)",
