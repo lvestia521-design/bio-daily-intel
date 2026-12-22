@@ -896,11 +896,15 @@
           "importance": "重点关注",
           "title": "Enveda 联手 Anthropic 用 Claude 起草核心 IND 文件，酒精性肝病首创新药 ENV-096 获 FDA 无临床暂停一次性放行",
           "summary": "AI 制药独角兽 Enveda 宣布其 PRISM 平台两年多内送入临床的第四款首创口服小分子 ENV-096（抑制 NLRP3 炎症小体及 IL-1β/TNFα/IL-23/TL1A 等多细胞因子，主攻尚无获批药物的酒精性肝病 ALD）已获 FDA IND 一次性无临床暂停放行并完成 I 期首例给药。该案例成为行业首批公开披露由前沿大模型起草核心文档并过审的 IND：Enveda 与 Anthropic 合作让 Claude 基于毒理、生物分析与 PK 结构化数据层撰写《研究者手册（IB）》，经质量与临床团队逐源核验仅检出 1 处微小单位换算误差；同期 Claude 将 Module 2 摘要初稿撰写从约 3 个月压缩至 4 小时，其 CMC 批记录审阅工具在 1061 页 II 期生产批记录测试中检出全部 11 项人工问题并多发现 7 项，总审阅耗时下降 89%（近 26 小时缩至不足 3 小时）且零幻觉。",
-          "insight": "继 Anthropic 推出 Claude Conjectures 切入上游假说发现后，大模型已进一步打通“分子发现 → IND 监管文档起草 → CMC 批记录质控”这一最严合规的研发中下游环节，为创新药企从 PCC 到 FIH 的提速降本提供可验证样板。",
+          "insight": "继 Anthropic 2026 年 10 月披露与 Generate:Biomedicines（缩减 CAR-T 信号域 70%/表达升 10 倍）、BigHat、Divergence Labs、BMS 等药企研发实测并携手诺和诺德、赛诺菲、CRO 巨头 ICON 后，Enveda 成为该矩阵中率先跑通 FDA 临床申报全流程的标杆案例，印证大模型已切入“分子发现 → IND 监管文档起草 → CMC 批记录质控”这一最严合规环节。",
           "sources": [
             {
               "label": "BioSpace / Business Wire 原文通稿",
               "url": "https://www.biospace.com/press-releases/fda-clears-envedas-ai-drafted-ind-for-env-096-its-fourth-asset-to-enter-clinical-trials"
+            },
+            {
+              "label": "Anthropic 官方药企研发实测报告（含 Enveda 等 6 家案例）",
+              "url": "https://www.anthropic.com/research/early-progress-drug-development"
             },
             {
               "label": "FirstWord Pharma 报道",
@@ -1295,8 +1299,8 @@
           "category": "技术范式与学术突破",
           "importance": "重点关注",
           "title": "Anthropic 发布 Claude Conjectures 公开 270 项 AI 生物学新猜想，并设立最高 1 亿美元科研资助悬赏全球实验室验证",
-          "summary": "Anthropic 12 月 17 日宣布，过去两个月由分子生物学团队协作数千个 Claude 智能体扫描海量公开基因组与蛋白结构数据，从 230 万条候选线索中精选公开 270 项“Claude 猜想（Claude Conjectures）”，同步设立最高 1 亿美元资助计划面向全球高校及非营利实验室开放验证（单个获批项目获 12 万美元现金 + 10 万美元 Claude 算力额度，2027 年 1 月首周启动评审，须 6 个月内公开含阴性结果在内的实验数据）。猜想涵盖 4/8/16 碱基非经典遗传密码、约 60 项天然基因编辑器线索、人体病毒感染后异常 RNA 重剪接触发自免机制等；Anthropic 自有实验室已对其中 4 项给出初步湿实验支持（含全新 RNA 引导 DNA 切割酶家族 FRIDGE、疑似动物界首个自剪接蛋白等），并同日开源蛋白结构比对工具 VIA-align 与公开基因组数据库接口 mgdb。",
-          "insight": "【投后关联 · 格瑞农 / CGT 基因编辑】前沿大模型正从“蛋白结构预测”跨入“自主扫描跨物种基因组并生成原创科学假设 + 发现新型基因编辑酶/微生物工具”的 Agentic 科研新范式；尽管多数猜想尚待湿实验确证，但 Anthropic 直接出资 1 亿美元打通“AI 提出假设—全球学术界湿实验验证”闭环，将显著加速合成生物与新型基因编辑工具的源头供给。",
+          "summary": "Anthropic 12 月 17 日宣布，过去两个月由分子生物学团队协作数千个 Claude 智能体扫描海量公开基因组与蛋白结构数据，从约 230 万条候选线索中精选公开 270 项“Claude 猜想（Claude Conjectures）”，并同日开源蛋白结构比对工具 VIA-align 与公开基因组数据库接口 mgdb。12 月 18 日官方进一步澄清最高 1 亿美元验证资助细则：单个获批项目获 12 万美元现金与 10 万美元 Claude 算力额度（两项独立分池发放），面向具机构批准的高校与非营利实验室，须经 Anthropic 生命科学验证计划（Life Sciences Verification Program）接入企业/团队版，2027 年 1 月首周启动评审，须在获批 6 个月内公开含阴性结果在内的实验数据。猜想涵盖 4/8/16 碱基非经典遗传密码、疑似“第 23 种氨基酸”、约 60 项天然基因编辑器线索等；Anthropic 自有实验室已对 4 项给出初步湿实验支持（含 2026 年 10～11 月在 24 个噬菌体蛋白上测试的全新 RNA 引导 DNA 切割酶家族 FRIDGE 及疑似动物界首个自剪接蛋白），其余约 266 项尚未验证。截至 12 月 22 日尚无第三方独立湿实验复现或证伪，生科社区早期反馈（如 AiCell 12 月 22 日周报）已指出个别条目与既有文献存在重合（官方亦坦承部分猜想可能已知或被证伪），学界共识指向高通量自动化湿实验验证正成为核心瓶颈。",
+          "insight": "【投后关联 · 格瑞农 / CGT 基因编辑】前沿大模型正从“蛋白结构预测”跨入“自主扫描跨物种基因组并生成原创科学假设 + 发现新型基因编辑酶/微生物工具”的 Agentic 科研新范式（如直接源自噬菌体的新型切割酶 FRIDGE）；尽管 266 项猜想尚未经第三方复现且存在文献重合争议，但 Anthropic 出资 1 亿美元打通“AI 提假说—全球高校做湿实验”闭环，凸显算力与干实验成本骤降后，自动化湿实验验证与产业转化能力才是真正护城河。",
           "sources": [
             {
               "label": "Anthropic 官方公告 (Claude Conjectures)",
@@ -1305,6 +1309,18 @@
             {
               "label": "R&D World 深度报道",
               "url": "https://www.rdworldonline.com/anthropic-claude-conjectures-100-million-biology-grants/"
+            },
+            {
+              "label": "SoRank 资助规则更新（12月18日）",
+              "url": "https://www.sorank.com/news/anthropic-claude-conjectures-100-million-biology-grants"
+            },
+            {
+              "label": "ANTM 深度核查（4项初验与查重边界）",
+              "url": "https://www.antm.ai/articles/claude-conjectures-biology-catalog-grants-four-verified-read-closely"
+            },
+            {
+              "label": "AiCell 实验室周报（12月22日学界反响）",
+              "url": "https://aicell.io/post/newsletter-2026-12-22/"
             },
             {
               "label": "36氪中文报道",
