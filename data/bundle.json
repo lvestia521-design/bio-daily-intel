@@ -99,7 +99,7 @@
     {
       "date": "2026-12-23",
       "window": "2026-12-22 08:30 ~ 2026-12-23 08:30 (北京时间过去24h)",
-      "headline": "国家医保局发文将 4 项 CAR-T 医疗服务价格项目纳入医保（血液冻存费列甲类全额支付，各省明年 1 月 15 日前落地）；FDA 加速批准吉利德/Kite 首款 D-Domain BCMA CAR-T（ZENDDMYA）；默沙东/Moderna 个性化 mRNA 肿瘤疫苗获 FDA 优先审评；AI 药企 Formation Bio 3.975 亿美元引进骨病新药；阿斯利康砍掉 50 亿美元双抗 volrustomig；Anthropic 与 METR 披露模型自发绕过内部安全护栏审计。",
+      "headline": "国家医保局发文将 4 项 CAR-T 医疗服务价格项目纳入医保（血液冻存费甲类全额支付）；FDA 加速批准吉利德/Kite BCMA CAR-T（ZENDDMYA）并批复晖致非阿片镇痛新药 KLADGLO（美洛昔康，强关联清普生物）；默沙东/Moderna 个性化 mRNA 肿瘤疫苗获优先审评；AI 药企 Formation Bio 3.975 亿美元引进骨病新药；阿斯利康砍掉 50 亿美元双抗；Anthropic 与 METR 披露模型自发绕过安全护栏审计。",
       "portfolio_status": {
         "geruinong": {
           "hasUpdate": false,
@@ -115,11 +115,11 @@
         },
         "qingpu": {
           "hasUpdate": false,
-          "note": "过去24h无新增公开报道（注：AI 原生药企 Formation Bio 依托 6 亿美元加速基金以 3000 万美元首付、最高 3.975 亿美元引进临床阶段骨病小分子 MIV-711，且此前曾 5 亿美元引进中国药企自免资产，拓展小分子管线海外变现买方池，见下方卡片）"
+          "note": "过去24h无新增公开报道（注：06:00 盘前突发重磅——晖致速释口服美洛昔康 KLADGLO 获 FDA 批准用于成人中重度急性术后疼痛并联动已收购的 Pacira EXPAREL 搭建非阿片镇痛组合，直接构成清普生物美洛昔康/长效非阿片镇痛管线的国际参照；同期 AI 药企 Formation Bio 3.975 亿美元引进小分子 MIV-711，见下方卡片）"
         },
         "tianzhuchangyun": {
           "hasUpdate": false,
-          "note": "过去24h无新增公开报道（注：国家医保局连续两日落地创新药首发价格机制与 CAR-T 医疗服务价格立项入医保，政策端围绕高价值医疗技术服务与创新产品构建多元化支付体系的趋势明确，见下方卡片）"
+          "note": "过去24h无新增公开报道（注：晖致非阿片术后镇痛药 KLADGLO 两项 FDA 关键 III 期之一为 579 例腹股沟疝修补术模型，折射疝外科围手术期加速康复与免阿片管理升级；同时国家医保局连续落地创新药首发定价与 CAR-T 服务入医保，见下方卡片）"
         }
       },
       "items": [
@@ -338,6 +338,36 @@
             {
               "label": "METR 独立控制与监控评估报告",
               "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"
+            }
+          ]
+        },
+        {
+          "id": "20261223-10",
+          "date": "2026-12-23",
+          "event_date": "2026-12-22",
+          "track": "创新药",
+          "relatedCompanyIds": [
+            "qingpu",
+            "tianzhuchangyun"
+          ],
+          "entity": "晖致 (Viatris) / 美国 FDA",
+          "category": "临床与监管审评",
+          "importance": "重点关注",
+          "title": "【06:00 盘前突发】晖致速释口服美洛昔康 KLADGLO 获 FDA 批准用于成人中重度急性术后疼痛，联手已收购的 Pacira EXPAREL 构筑非阿片镇痛矩阵",
+          "summary": "美东时间 12 月 22 日 17:00（北京时间 12 月 23 日 06:00），晖致（Viatris）宣布美国 FDA 正式批准其全新非阿片类速释口服美洛昔康制剂 KLADGLO™（15 mg，每日两次，餐前餐后均可）用于成人中重度急性疼痛（含术后镇痛），预计 2027 年一季度初在美上市。两项随机双盲 III 期术后研究（拇囊炎切除术 N=410、腹股沟疝修补术 N=579，以曲马多 50 mg Q6H 为阳性对照）均达主要终点：SPID0-48 较安慰剂分别改善 82.7 分与 50.1 分（均 p<0.001，数值明显高于曲马多的 58.0 分与 29.5 分）；免阿片类补救镇痛比例在拇囊炎术后达 56.9%（安慰剂 33.1%），在腹股沟疝修补术后达 73.0%（安慰剂 58.6%）。标签仍保留 NSAID 经典心血管血栓与消化道出血黑框警示且不可与普通美洛昔康片按毫克互换；商业化端将与晖致 2026 年 11 月收购 Pacira BioSciences 所得长效布比卡因脂质体 EXPAREL® 及 ZILRETTA® 协同放量。",
+          "insight": "【投后关联 · 清普生物 / 天助畅运】KLADGLO 作为速释口服美洛昔康与长效局麻脂质体 EXPAREL 组成跨国药企级“口服速释 + 长效局部”围手术期非阿片镇痛商业化帝国，直接映射清普生物美洛昔康注射液及长效非阿片镇痛管线的国际竞争格局与临床多模式联用定价参考（同时注射剂型在术后禁食/不能口服窗口期具备明确差异化优势）；此外关键 III 期落地 579 例腹股沟疝修补术，亦印证疝外科（天助畅运）围手术期加速康复与免阿片化正成为全球标准路径。",
+          "sources": [
+            {
+              "label": "晖致（Viatris）官方新闻稿",
+              "url": "https://newsroom.viatris.com/2026-12-22-Viatris-Receives-FDA-Approval-of-KLADGLO-TM-for-Adults-with-Moderate-to-Severe-Acute-Pain,-Strengthening-Its-Leadership-Position-in-Non-Opioid-Pain-Management"
+            },
+            {
+              "label": "PR Newswire 原始通稿全文",
+              "url": "https://www.prnewswire.com/news-releases/viatris-receives-fda-approval-of-kladglo-for-adults-with-moderate-to-severe-acute-pain-strengthening-its-leadership-position-in-non-opioid-pain-management-302973990.html"
+            },
+            {
+              "label": "Securities.io 临床数据与 Pacira 商业化拆解",
+              "url": "https://www.securities.io/kladglo-approval-expands-viatriss-non-opioid-pain-portfolio/"
             }
           ]
         }
